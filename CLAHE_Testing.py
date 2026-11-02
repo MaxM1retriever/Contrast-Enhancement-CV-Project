@@ -22,6 +22,22 @@ def clahe_enhance(image, clip_limit=40.0, tile_grid_size=(8, 8)):
 ###########################################
 
 
+def he_enhance(image):
+
+    lab = cv2.cvtcolor(image, cv2.COLOR_BGR2LAB) #convert BGR to LAB
+    #grab the light channel separately from the other channels
+    light_channel, a_channel, b_channel = cv2.split(lab)
+
+
+    #apply global histogram equalization to the light channel
+    light_enhanced = cv2.equalizeHist(light_channel)
+
+    all_enhanced = cv2.merge((light_enhanced, a_channel, b_channel)) #recombine
+    enhanced_image = cv2.cvtcolor(all_enhanced, cv2.COLOR_LAB2BGR) #convert back to BGR
+
+    return enhanced_image
+
+
 ############# FACE DETECTION ###############
 #face_detector = cv2.FaceDetectorYN -- IN PROGRESS
 
