@@ -38,25 +38,4 @@ def he_enhance(image):
     return enhanced_image
 
 
-############# FACE DETECTION ###############
-#face_detector = cv2.FaceDetectorYN -- IN PROGRESS
 
-
-def face_detection(image):
-    gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)#convert from BGR to grayscale
-
-    #run the face detection model
-    faces = face_detector.detectMultiScale(gray, scaleFactor=1.1, minNeighbors=5, minSize=(30, 30))
-
-    return faces #array of bounding boxes' [(X, Y), width, height]
-
-###########################################
-
-
-
-############### FACE MASK #################
-def face_mask(image, faces):
-    #IN PROGRESS
-    pass
-
-###########################################
