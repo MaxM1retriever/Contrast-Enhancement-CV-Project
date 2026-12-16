@@ -1,4 +1,16 @@
-"""Run with Python and opencv-python-headless==4.12.0.88, scikit-image, numpy, pandas, matplotlib."""
+"""
+Run with Python and opencv-python-headless==4.12.0.88, scikit-image, numpy, pandas, matplotlib.
+
+We wanted to see if we could bring out detail in a photo without changing the face too much. We tried four lighting changes on 100 face crops and two portraits.
+For each one, we ran CLAHE to boost the contrast, then tried blending the face from the input photo back into the result.
+On average, blending changed the face crops about half as much as regular CLAHE. It also kept some of the poor lighting. 
+Open `portrait_comparison.png` to see the difference for yourself.
+
+## Sources
+- [LFW face crops](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.lfw_subset)
+- [NASA astronaut portrait](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut)
+- [Grace Hopper portrait](https://github.com/matplotlib/matplotlib/blob/main/lib/matplotlib/mpl-data/sample_data/grace_hopper.jpg) """
+
 from pathlib import Path
 import cv2
 import numpy as np
