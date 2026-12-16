@@ -1,0 +1,1249 @@
+group,source,condition,detected_boxes,region,method,change_from_input_MAE,error_to_clean_MAE
+portrait,Astronaut,Dark,1,face box,Input,0.0,75.69898430286241
+portrait,Astronaut,Dark,1,outside box,Input,0.0,56.87571721864683
+portrait,Astronaut,Dark,1,face box,CLAHE,39.33067405355494,36.63785780240074
+portrait,Astronaut,Dark,1,outside box,CLAHE,27.759169929295442,33.091062570042816
+portrait,Astronaut,Dark,1,face box,Face-aware CLAHE,11.067257617728531,64.72960295475531
+portrait,Astronaut,Dark,1,outside box,Face-aware CLAHE,27.188080178361428,33.580338365222154
+portrait,Astronaut,Bright,1,face box,Input,0.0,78.35069252077562
+portrait,Astronaut,Bright,1,outside box,Input,0.0,82.46428623164071
+portrait,Astronaut,Bright,1,face box,CLAHE,14.301532779316712,64.08048014773776
+portrait,Astronaut,Bright,1,outside box,CLAHE,18.705221654636752,64.14225456537571
+portrait,Astronaut,Bright,1,face box,Face-aware CLAHE,6.123545706371191,72.22714681440443
+portrait,Astronaut,Bright,1,outside box,Face-aware CLAHE,18.474784587486518,64.36707898919744
+portrait,Astronaut,Low contrast,1,face box,Input,0.0,26.905263157894737
+portrait,Astronaut,Low contrast,1,outside box,Input,0.0,36.79864148220139
+portrait,Astronaut,Low contrast,1,face box,CLAHE,20.10522622345337,13.645244690674053
+portrait,Astronaut,Low contrast,1,outside box,CLAHE,16.96652826009374,27.936541047228115
+portrait,Astronaut,Low contrast,1,face box,Face-aware CLAHE,6.575549399815328,21.745263157894737
+portrait,Astronaut,Low contrast,1,outside box,Face-aware CLAHE,16.62152057596098,28.16378857375385
+portrait,Astronaut,Uneven,1,face box,Input,0.0,32.88472760849492
+portrait,Astronaut,Uneven,1,outside box,Input,0.0,46.699624814151974
+portrait,Astronaut,Uneven,1,face box,CLAHE,16.430581717451524,28.19819021237304
+portrait,Astronaut,Uneven,1,outside box,CLAHE,18.771833274731122,33.15273053385957
+portrait,Astronaut,Uneven,1,face box,Face-aware CLAHE,4.963397968605725,31.756306555863343
+portrait,Astronaut,Uneven,1,outside box,Face-aware CLAHE,18.454049939619967,33.29556321993476
+portrait,Hopper,Dark,1,face box,Input,0.0,58.3431810188567
+portrait,Hopper,Dark,1,outside box,Input,0.0,37.05928674452147
+portrait,Hopper,Dark,1,face box,CLAHE,35.86529096664232,24.159828747666584
+portrait,Hopper,Dark,1,outside box,CLAHE,16.02663399453052,23.72001090794419
+portrait,Hopper,Dark,1,face box,Face-aware CLAHE,10.007081405730055,48.47177582988394
+portrait,Hopper,Dark,1,outside box,Face-aware CLAHE,13.718943376913414,25.171655370999343
+portrait,Hopper,Bright,1,face box,Input,0.0,85.58246083921759
+portrait,Hopper,Bright,1,outside box,Input,0.0,91.25591536262452
+portrait,Hopper,Bright,1,face box,CLAHE,30.406791927062198,55.36863214565917
+portrait,Hopper,Bright,1,outside box,CLAHE,13.78870252330216,79.25959485517248
+portrait,Hopper,Bright,1,face box,Face-aware CLAHE,10.367495874252631,75.21815734653572
+portrait,Hopper,Bright,1,outside box,Face-aware CLAHE,12.080133325061906,80.73035277635613
+portrait,Hopper,Low contrast,1,face box,Input,0.0,30.500446392338283
+portrait,Hopper,Low contrast,1,outside box,Input,0.0,41.53792578462238
+portrait,Hopper,Low contrast,1,face box,CLAHE,19.65614939263588,23.36174688201715
+portrait,Hopper,Low contrast,1,outside box,CLAHE,8.690777876000972,37.3975881036203
+portrait,Hopper,Low contrast,1,face box,Face-aware CLAHE,6.056089873657442,26.82046235424614
+portrait,Hopper,Low contrast,1,outside box,Face-aware CLAHE,7.509488877515677,37.709084870009356
+portrait,Hopper,Uneven,1,face box,Input,0.0,48.92400508616725
+portrait,Hopper,Uneven,1,outside box,Input,0.0,33.54415520298598
+portrait,Hopper,Uneven,1,face box,CLAHE,25.317851635419203,25.96785298812326
+portrait,Hopper,Uneven,1,outside box,CLAHE,9.772610720803156,26.75176543267317
+portrait,Hopper,Uneven,1,face box,Face-aware CLAHE,6.747578659740822,42.3707153099045
+portrait,Hopper,Uneven,1,outside box,Face-aware CLAHE,8.00551471538537,28.184576890667245
+LFW,lfw_000,Dark,1,whole crop,Input,0.0,52.9396
+LFW,lfw_000,Dark,1,whole crop,CLAHE,39.9854,14.0298
+LFW,lfw_000,Dark,1,whole crop,Face-aware CLAHE,11.904266666666667,41.043
+LFW,lfw_000,Bright,1,whole crop,Input,0.0,98.4992
+LFW,lfw_000,Bright,1,whole crop,CLAHE,12.7721,99.49243333333334
+LFW,lfw_000,Bright,1,whole crop,Face-aware CLAHE,6.118166666666666,99.89343333333333
+LFW,lfw_000,Low contrast,1,whole crop,Input,0.0,18.094
+LFW,lfw_000,Low contrast,1,whole crop,CLAHE,63.9886,74.5658
+LFW,lfw_000,Low contrast,1,whole crop,Face-aware CLAHE,19.854633333333332,31.9823
+LFW,lfw_000,Uneven,1,whole crop,Input,0.0,58.6286
+LFW,lfw_000,Uneven,1,whole crop,CLAHE,25.722,46.90626666666667
+LFW,lfw_000,Uneven,1,whole crop,Face-aware CLAHE,9.698266666666667,52.440733333333334
+LFW,lfw_001,Dark,1,whole crop,Input,0.0,56.1775
+LFW,lfw_001,Dark,1,whole crop,CLAHE,43.03196666666667,13.9974
+LFW,lfw_001,Dark,1,whole crop,Face-aware CLAHE,13.969733333333334,42.25703333333333
+LFW,lfw_001,Bright,1,whole crop,Input,0.0,98.0208
+LFW,lfw_001,Bright,1,whole crop,CLAHE,13.089266666666667,99.1176
+LFW,lfw_001,Bright,1,whole crop,Face-aware CLAHE,8.083333333333334,100.97213333333333
+LFW,lfw_001,Low contrast,1,whole crop,Input,0.0,19.4539
+LFW,lfw_001,Low contrast,1,whole crop,CLAHE,65.51053333333333,72.6963
+LFW,lfw_001,Low contrast,1,whole crop,Face-aware CLAHE,22.8808,32.088966666666664
+LFW,lfw_001,Uneven,0,whole crop,Input,0.0,64.7733
+LFW,lfw_001,Uneven,0,whole crop,CLAHE,25.459466666666668,51.0745
+LFW,lfw_001,Uneven,0,whole crop,Face-aware CLAHE,25.459466666666668,51.0745
+LFW,lfw_002,Dark,1,whole crop,Input,0.0,67.168
+LFW,lfw_002,Dark,1,whole crop,CLAHE,45.71406666666667,22.243533333333332
+LFW,lfw_002,Dark,1,whole crop,Face-aware CLAHE,20.4172,46.8732
+LFW,lfw_002,Bright,1,whole crop,Input,0.0,91.2945
+LFW,lfw_002,Bright,1,whole crop,CLAHE,6.9276333333333335,87.58133333333333
+LFW,lfw_002,Bright,1,whole crop,Face-aware CLAHE,3.4119333333333333,90.0503
+LFW,lfw_002,Low contrast,1,whole crop,Input,0.0,19.6774
+LFW,lfw_002,Low contrast,1,whole crop,CLAHE,56.25383333333333,52.21176666666667
+LFW,lfw_002,Low contrast,1,whole crop,Face-aware CLAHE,26.5938,30.325333333333333
+LFW,lfw_002,Uneven,1,whole crop,Input,0.0,70.1266
+LFW,lfw_002,Uneven,1,whole crop,CLAHE,27.0978,50.648666666666664
+LFW,lfw_002,Uneven,1,whole crop,Face-aware CLAHE,10.932966666666667,60.99903333333334
+LFW,lfw_003,Dark,1,whole crop,Input,0.0,55.2781
+LFW,lfw_003,Dark,1,whole crop,CLAHE,38.580933333333334,17.5365
+LFW,lfw_003,Dark,1,whole crop,Face-aware CLAHE,10.6104,44.68143333333333
+LFW,lfw_003,Bright,1,whole crop,Input,0.0,94.0068
+LFW,lfw_003,Bright,1,whole crop,CLAHE,14.518,96.05673333333333
+LFW,lfw_003,Bright,1,whole crop,Face-aware CLAHE,5.2941666666666665,96.20563333333334
+LFW,lfw_003,Low contrast,1,whole crop,Input,0.0,23.7367
+LFW,lfw_003,Low contrast,1,whole crop,CLAHE,46.92646666666667,54.48023333333333
+LFW,lfw_003,Low contrast,1,whole crop,Face-aware CLAHE,15.443633333333333,31.007266666666666
+LFW,lfw_003,Uneven,1,whole crop,Input,0.0,59.182
+LFW,lfw_003,Uneven,1,whole crop,CLAHE,21.1188,44.2768
+LFW,lfw_003,Uneven,1,whole crop,Face-aware CLAHE,5.0362,55.0526
+LFW,lfw_004,Dark,0,whole crop,Input,0.0,36.8857
+LFW,lfw_004,Dark,0,whole crop,CLAHE,27.897033333333333,10.760066666666667
+LFW,lfw_004,Dark,0,whole crop,Face-aware CLAHE,27.897033333333333,10.760066666666667
+LFW,lfw_004,Bright,0,whole crop,Input,0.0,97.4561
+LFW,lfw_004,Bright,0,whole crop,CLAHE,32.38433333333333,125.86283333333333
+LFW,lfw_004,Bright,0,whole crop,Face-aware CLAHE,32.38433333333333,125.86283333333333
+LFW,lfw_004,Low contrast,0,whole crop,Input,0.0,32.5393
+LFW,lfw_004,Low contrast,0,whole crop,CLAHE,52.9737,80.108
+LFW,lfw_004,Low contrast,0,whole crop,Face-aware CLAHE,52.9737,80.108
+LFW,lfw_004,Uneven,0,whole crop,Input,0.0,44.6715
+LFW,lfw_004,Uneven,0,whole crop,CLAHE,13.690533333333333,36.7381
+LFW,lfw_004,Uneven,0,whole crop,Face-aware CLAHE,13.690533333333333,36.7381
+LFW,lfw_005,Dark,1,whole crop,Input,0.0,54.9443
+LFW,lfw_005,Dark,1,whole crop,CLAHE,42.707966666666664,13.443333333333333
+LFW,lfw_005,Dark,1,whole crop,Face-aware CLAHE,16.76246666666667,38.182233333333336
+LFW,lfw_005,Bright,1,whole crop,Input,0.0,99.4064
+LFW,lfw_005,Bright,1,whole crop,CLAHE,15.914766666666667,105.1659
+LFW,lfw_005,Bright,1,whole crop,Face-aware CLAHE,8.219533333333333,104.0056
+LFW,lfw_005,Low contrast,1,whole crop,Input,0.0,14.0445
+LFW,lfw_005,Low contrast,1,whole crop,CLAHE,75.8113,84.86746666666667
+LFW,lfw_005,Low contrast,1,whole crop,Face-aware CLAHE,31.584733333333332,40.996833333333335
+LFW,lfw_005,Uneven,0,whole crop,Input,0.0,65.3254
+LFW,lfw_005,Uneven,0,whole crop,CLAHE,26.958966666666665,56.40923333333333
+LFW,lfw_005,Uneven,0,whole crop,Face-aware CLAHE,26.958966666666665,56.40923333333333
+LFW,lfw_006,Dark,1,whole crop,Input,0.0,59.1182
+LFW,lfw_006,Dark,1,whole crop,CLAHE,39.8247,19.947766666666666
+LFW,lfw_006,Dark,1,whole crop,Face-aware CLAHE,12.0589,47.0879
+LFW,lfw_006,Bright,1,whole crop,Input,0.0,95.0017
+LFW,lfw_006,Bright,1,whole crop,CLAHE,11.006833333333333,93.41786666666667
+LFW,lfw_006,Bright,1,whole crop,Face-aware CLAHE,3.6197,94.77786666666667
+LFW,lfw_006,Low contrast,1,whole crop,Input,0.0,17.9914
+LFW,lfw_006,Low contrast,1,whole crop,CLAHE,57.925333333333334,61.248666666666665
+LFW,lfw_006,Low contrast,1,whole crop,Face-aware CLAHE,18.381033333333335,26.2595
+LFW,lfw_006,Uneven,0,whole crop,Input,0.0,59.8825
+LFW,lfw_006,Uneven,0,whole crop,CLAHE,23.150266666666667,46.1649
+LFW,lfw_006,Uneven,0,whole crop,Face-aware CLAHE,23.150266666666667,46.1649
+LFW,lfw_007,Dark,1,whole crop,Input,0.0,55.9078
+LFW,lfw_007,Dark,1,whole crop,CLAHE,45.974866666666664,10.912466666666667
+LFW,lfw_007,Dark,1,whole crop,Face-aware CLAHE,10.568533333333333,45.33926666666667
+LFW,lfw_007,Bright,1,whole crop,Input,0.0,99.1195
+LFW,lfw_007,Bright,1,whole crop,CLAHE,10.894066666666667,98.20763333333333
+LFW,lfw_007,Bright,1,whole crop,Face-aware CLAHE,3.2856666666666667,99.42683333333333
+LFW,lfw_007,Low contrast,1,whole crop,Input,0.0,13.8294
+LFW,lfw_007,Low contrast,1,whole crop,CLAHE,77.09526666666666,84.76106666666666
+LFW,lfw_007,Low contrast,1,whole crop,Face-aware CLAHE,18.518233333333335,27.206433333333333
+LFW,lfw_007,Uneven,0,whole crop,Input,0.0,68.4291
+LFW,lfw_007,Uneven,0,whole crop,CLAHE,26.792766666666665,56.072066666666665
+LFW,lfw_007,Uneven,0,whole crop,Face-aware CLAHE,26.792766666666665,56.072066666666665
+LFW,lfw_008,Dark,1,whole crop,Input,0.0,58.4704
+LFW,lfw_008,Dark,1,whole crop,CLAHE,41.0158,19.301733333333335
+LFW,lfw_008,Dark,1,whole crop,Face-aware CLAHE,11.5936,46.89293333333333
+LFW,lfw_008,Bright,1,whole crop,Input,0.0,95.0202
+LFW,lfw_008,Bright,1,whole crop,CLAHE,10.415333333333333,92.27133333333333
+LFW,lfw_008,Bright,1,whole crop,Face-aware CLAHE,3.7706666666666666,94.87566666666666
+LFW,lfw_008,Low contrast,1,whole crop,Input,0.0,19.798
+LFW,lfw_008,Low contrast,1,whole crop,CLAHE,51.612233333333336,56.06243333333333
+LFW,lfw_008,Low contrast,1,whole crop,Face-aware CLAHE,15.708633333333333,27.432566666666666
+LFW,lfw_008,Uneven,1,whole crop,Input,0.0,61.3499
+LFW,lfw_008,Uneven,1,whole crop,CLAHE,22.776633333333333,48.01813333333333
+LFW,lfw_008,Uneven,1,whole crop,Face-aware CLAHE,4.539366666666667,57.5008
+LFW,lfw_009,Dark,1,whole crop,Input,0.0,54.5744
+LFW,lfw_009,Dark,1,whole crop,CLAHE,40.398466666666664,15.107733333333334
+LFW,lfw_009,Dark,1,whole crop,Face-aware CLAHE,8.021,46.55513333333333
+LFW,lfw_009,Bright,1,whole crop,Input,0.0,98.2948
+LFW,lfw_009,Bright,1,whole crop,CLAHE,17.599666666666668,105.20573333333333
+LFW,lfw_009,Bright,1,whole crop,Face-aware CLAHE,4.4989,100.59616666666666
+LFW,lfw_009,Low contrast,1,whole crop,Input,0.0,18.5972
+LFW,lfw_009,Low contrast,1,whole crop,CLAHE,62.52526666666667,71.57133333333333
+LFW,lfw_009,Low contrast,1,whole crop,Face-aware CLAHE,13.994966666666667,25.757233333333332
+LFW,lfw_009,Uneven,0,whole crop,Input,0.0,61.0104
+LFW,lfw_009,Uneven,0,whole crop,CLAHE,21.854866666666666,49.43293333333333
+LFW,lfw_009,Uneven,0,whole crop,Face-aware CLAHE,21.854866666666666,49.43293333333333
+LFW,lfw_010,Dark,1,whole crop,Input,0.0,58.0466
+LFW,lfw_010,Dark,1,whole crop,CLAHE,41.312133333333335,17.548133333333332
+LFW,lfw_010,Dark,1,whole crop,Face-aware CLAHE,11.183266666666666,46.8804
+LFW,lfw_010,Bright,1,whole crop,Input,0.0,96.6306
+LFW,lfw_010,Bright,1,whole crop,CLAHE,9.089466666666667,92.45873333333333
+LFW,lfw_010,Bright,1,whole crop,Face-aware CLAHE,3.1985,95.8721
+LFW,lfw_010,Low contrast,1,whole crop,Input,0.0,18.814
+LFW,lfw_010,Low contrast,1,whole crop,CLAHE,55.740066666666664,61.53046666666667
+LFW,lfw_010,Low contrast,1,whole crop,Face-aware CLAHE,15.381166666666667,24.50883333333333
+LFW,lfw_010,Uneven,1,whole crop,Input,0.0,66.8693
+LFW,lfw_010,Uneven,1,whole crop,CLAHE,27.27103333333333,53.5174
+LFW,lfw_010,Uneven,1,whole crop,Face-aware CLAHE,5.932366666666667,62.370733333333334
+LFW,lfw_011,Dark,1,whole crop,Input,0.0,63.5448
+LFW,lfw_011,Dark,1,whole crop,CLAHE,37.6964,26.564533333333333
+LFW,lfw_011,Dark,1,whole crop,Face-aware CLAHE,8.7001,54.87943333333333
+LFW,lfw_011,Bright,1,whole crop,Input,0.0,90.8373
+LFW,lfw_011,Bright,1,whole crop,CLAHE,14.606933333333334,95.11276666666667
+LFW,lfw_011,Bright,1,whole crop,Face-aware CLAHE,4.963066666666666,93.1135
+LFW,lfw_011,Low contrast,1,whole crop,Input,0.0,20.3686
+LFW,lfw_011,Low contrast,1,whole crop,CLAHE,48.9933,47.847233333333335
+LFW,lfw_011,Low contrast,1,whole crop,Face-aware CLAHE,13.143,25.111133333333335
+LFW,lfw_011,Uneven,1,whole crop,Input,0.0,66.3352
+LFW,lfw_011,Uneven,1,whole crop,CLAHE,22.567,51.095866666666666
+LFW,lfw_011,Uneven,1,whole crop,Face-aware CLAHE,5.529866666666667,62.118066666666664
+LFW,lfw_012,Dark,1,whole crop,Input,0.0,48.8038
+LFW,lfw_012,Dark,1,whole crop,CLAHE,31.746066666666668,18.175933333333333
+LFW,lfw_012,Dark,1,whole crop,Face-aware CLAHE,9.364666666666666,39.446866666666665
+LFW,lfw_012,Bright,1,whole crop,Input,0.0,96.908
+LFW,lfw_012,Bright,1,whole crop,CLAHE,16.621066666666668,99.5528
+LFW,lfw_012,Bright,1,whole crop,Face-aware CLAHE,5.568666666666667,97.61226666666667
+LFW,lfw_012,Low contrast,1,whole crop,Input,0.0,22.3292
+LFW,lfw_012,Low contrast,1,whole crop,CLAHE,50.68213333333333,64.9648
+LFW,lfw_012,Low contrast,1,whole crop,Face-aware CLAHE,14.692133333333333,32.97946666666667
+LFW,lfw_012,Uneven,1,whole crop,Input,0.0,62.015
+LFW,lfw_012,Uneven,1,whole crop,CLAHE,20.70606666666667,49.47853333333333
+LFW,lfw_012,Uneven,1,whole crop,Face-aware CLAHE,7.408833333333333,57.30003333333333
+LFW,lfw_013,Dark,0,whole crop,Input,0.0,45.393
+LFW,lfw_013,Dark,0,whole crop,CLAHE,28.0655,18.0853
+LFW,lfw_013,Dark,0,whole crop,Face-aware CLAHE,28.0655,18.0853
+LFW,lfw_013,Bright,0,whole crop,Input,0.0,97.1724
+LFW,lfw_013,Bright,0,whole crop,CLAHE,20.622666666666667,108.0506
+LFW,lfw_013,Bright,0,whole crop,Face-aware CLAHE,20.622666666666667,108.0506
+LFW,lfw_013,Low contrast,0,whole crop,Input,0.0,25.2552
+LFW,lfw_013,Low contrast,0,whole crop,CLAHE,45.3867,63.37756666666667
+LFW,lfw_013,Low contrast,0,whole crop,Face-aware CLAHE,45.3867,63.37756666666667
+LFW,lfw_013,Uneven,0,whole crop,Input,0.0,56.6895
+LFW,lfw_013,Uneven,0,whole crop,CLAHE,16.6594,45.7779
+LFW,lfw_013,Uneven,0,whole crop,Face-aware CLAHE,16.6594,45.7779
+LFW,lfw_014,Dark,0,whole crop,Input,0.0,50.1454
+LFW,lfw_014,Dark,0,whole crop,CLAHE,41.58826666666667,10.720866666666666
+LFW,lfw_014,Dark,0,whole crop,Face-aware CLAHE,41.58826666666667,10.720866666666666
+LFW,lfw_014,Bright,0,whole crop,Input,0.0,99.9013
+LFW,lfw_014,Bright,0,whole crop,CLAHE,13.915733333333334,103.96836666666667
+LFW,lfw_014,Bright,0,whole crop,Face-aware CLAHE,13.915733333333334,103.96836666666667
+LFW,lfw_014,Low contrast,0,whole crop,Input,0.0,15.858
+LFW,lfw_014,Low contrast,0,whole crop,CLAHE,71.9565,85.6845
+LFW,lfw_014,Low contrast,0,whole crop,Face-aware CLAHE,71.9565,85.6845
+LFW,lfw_014,Uneven,0,whole crop,Input,0.0,65.241
+LFW,lfw_014,Uneven,0,whole crop,CLAHE,24.25186666666667,56.824133333333336
+LFW,lfw_014,Uneven,0,whole crop,Face-aware CLAHE,24.25186666666667,56.824133333333336
+LFW,lfw_015,Dark,1,whole crop,Input,0.0,61.4534
+LFW,lfw_015,Dark,1,whole crop,CLAHE,36.6658,25.1638
+LFW,lfw_015,Dark,1,whole crop,Face-aware CLAHE,8.9989,52.46556666666667
+LFW,lfw_015,Bright,1,whole crop,Input,0.0,88.7891
+LFW,lfw_015,Bright,1,whole crop,CLAHE,10.8543,90.65813333333334
+LFW,lfw_015,Bright,1,whole crop,Face-aware CLAHE,3.9215666666666666,89.88013333333333
+LFW,lfw_015,Low contrast,1,whole crop,Input,0.0,24.4972
+LFW,lfw_015,Low contrast,1,whole crop,CLAHE,40.133066666666664,41.4456
+LFW,lfw_015,Low contrast,1,whole crop,Face-aware CLAHE,11.565033333333334,28.12923333333333
+LFW,lfw_015,Uneven,1,whole crop,Input,0.0,62.2585
+LFW,lfw_015,Uneven,1,whole crop,CLAHE,20.740066666666667,48.377633333333335
+LFW,lfw_015,Uneven,1,whole crop,Face-aware CLAHE,4.2644,58.4421
+LFW,lfw_016,Dark,0,whole crop,Input,0.0,48.6355
+LFW,lfw_016,Dark,0,whole crop,CLAHE,32.034,17.565966666666668
+LFW,lfw_016,Dark,0,whole crop,Face-aware CLAHE,32.034,17.565966666666668
+LFW,lfw_016,Bright,0,whole crop,Input,0.0,97.2752
+LFW,lfw_016,Bright,0,whole crop,CLAHE,16.055733333333333,99.06446666666666
+LFW,lfw_016,Bright,0,whole crop,Face-aware CLAHE,16.055733333333333,99.06446666666666
+LFW,lfw_016,Low contrast,0,whole crop,Input,0.0,23.8975
+LFW,lfw_016,Low contrast,0,whole crop,CLAHE,39.7376,53.70303333333333
+LFW,lfw_016,Low contrast,0,whole crop,Face-aware CLAHE,39.7376,53.70303333333333
+LFW,lfw_016,Uneven,0,whole crop,Input,0.0,57.5696
+LFW,lfw_016,Uneven,0,whole crop,CLAHE,20.380866666666666,44.0638
+LFW,lfw_016,Uneven,0,whole crop,Face-aware CLAHE,20.380866666666666,44.0638
+LFW,lfw_017,Dark,1,whole crop,Input,0.0,52.2481
+LFW,lfw_017,Dark,1,whole crop,CLAHE,37.8569,15.9758
+LFW,lfw_017,Dark,1,whole crop,Face-aware CLAHE,12.754933333333334,39.54456666666667
+LFW,lfw_017,Bright,1,whole crop,Input,0.0,92.7196
+LFW,lfw_017,Bright,1,whole crop,CLAHE,19.287,105.35346666666666
+LFW,lfw_017,Bright,1,whole crop,Face-aware CLAHE,8.8514,98.7582
+LFW,lfw_017,Low contrast,1,whole crop,Input,0.0,26.2511
+LFW,lfw_017,Low contrast,1,whole crop,CLAHE,55.92633333333333,66.69983333333333
+LFW,lfw_017,Low contrast,1,whole crop,Face-aware CLAHE,21.0362,37.9229
+LFW,lfw_017,Uneven,1,whole crop,Input,0.0,63.568
+LFW,lfw_017,Uneven,1,whole crop,CLAHE,23.438966666666666,48.1709
+LFW,lfw_017,Uneven,1,whole crop,Face-aware CLAHE,7.653366666666667,57.72103333333333
+LFW,lfw_018,Dark,1,whole crop,Input,0.0,59.276
+LFW,lfw_018,Dark,1,whole crop,CLAHE,34.92503333333333,24.732566666666667
+LFW,lfw_018,Dark,1,whole crop,Face-aware CLAHE,9.690833333333334,49.621566666666666
+LFW,lfw_018,Bright,1,whole crop,Input,0.0,87.9861
+LFW,lfw_018,Bright,1,whole crop,CLAHE,13.127233333333333,95.9128
+LFW,lfw_018,Bright,1,whole crop,Face-aware CLAHE,6.572266666666667,93.1067
+LFW,lfw_018,Low contrast,1,whole crop,Input,0.0,29.115
+LFW,lfw_018,Low contrast,1,whole crop,CLAHE,34.524433333333334,39.586166666666664
+LFW,lfw_018,Low contrast,1,whole crop,Face-aware CLAHE,11.4928,30.936666666666667
+LFW,lfw_018,Uneven,1,whole crop,Input,0.0,56.1161
+LFW,lfw_018,Uneven,1,whole crop,CLAHE,22.247366666666668,38.33193333333333
+LFW,lfw_018,Uneven,1,whole crop,Face-aware CLAHE,4.553433333333333,52.10346666666667
+LFW,lfw_019,Dark,1,whole crop,Input,0.0,48.5304
+LFW,lfw_019,Dark,1,whole crop,CLAHE,38.739533333333334,11.954066666666666
+LFW,lfw_019,Dark,1,whole crop,Face-aware CLAHE,16.998833333333334,31.6419
+LFW,lfw_019,Bright,1,whole crop,Input,0.0,99.8895
+LFW,lfw_019,Bright,1,whole crop,CLAHE,13.303433333333333,100.79826666666666
+LFW,lfw_019,Bright,1,whole crop,Face-aware CLAHE,6.9472,101.10303333333333
+LFW,lfw_019,Low contrast,1,whole crop,Input,0.0,17.9124
+LFW,lfw_019,Low contrast,1,whole crop,CLAHE,64.96573333333333,80.14726666666667
+LFW,lfw_019,Low contrast,1,whole crop,Face-aware CLAHE,29.3777,44.79116666666667
+LFW,lfw_019,Uneven,0,whole crop,Input,0.0,60.3923
+LFW,lfw_019,Uneven,0,whole crop,CLAHE,22.952566666666666,52.5124
+LFW,lfw_019,Uneven,0,whole crop,Face-aware CLAHE,22.952566666666666,52.5124
+LFW,lfw_020,Dark,1,whole crop,Input,0.0,61.9088
+LFW,lfw_020,Dark,1,whole crop,CLAHE,49.971,12.895
+LFW,lfw_020,Dark,1,whole crop,Face-aware CLAHE,19.934,42.002266666666664
+LFW,lfw_020,Bright,1,whole crop,Input,0.0,99.4752
+LFW,lfw_020,Bright,1,whole crop,CLAHE,9.9861,99.45123333333333
+LFW,lfw_020,Bright,1,whole crop,Face-aware CLAHE,5.510033333333333,101.18036666666667
+LFW,lfw_020,Low contrast,1,whole crop,Input,0.0,10.2718
+LFW,lfw_020,Low contrast,1,whole crop,CLAHE,89.9663,92.0525
+LFW,lfw_020,Low contrast,1,whole crop,Face-aware CLAHE,36.9193,39.8521
+LFW,lfw_020,Uneven,0,whole crop,Input,0.0,69.7387
+LFW,lfw_020,Uneven,0,whole crop,CLAHE,29.942133333333334,55.085233333333335
+LFW,lfw_020,Uneven,0,whole crop,Face-aware CLAHE,29.942133333333334,55.085233333333335
+LFW,lfw_021,Dark,1,whole crop,Input,0.0,51.5134
+LFW,lfw_021,Dark,1,whole crop,CLAHE,40.67366666666667,13.007466666666666
+LFW,lfw_021,Dark,1,whole crop,Face-aware CLAHE,20.8183,31.053766666666668
+LFW,lfw_021,Bright,1,whole crop,Input,0.0,98.4197
+LFW,lfw_021,Bright,1,whole crop,CLAHE,15.203766666666667,100.60546666666667
+LFW,lfw_021,Bright,1,whole crop,Face-aware CLAHE,8.2774,100.93176666666666
+LFW,lfw_021,Low contrast,1,whole crop,Input,0.0,16.5396
+LFW,lfw_021,Low contrast,1,whole crop,CLAHE,68.73886666666667,81.49733333333333
+LFW,lfw_021,Low contrast,1,whole crop,Face-aware CLAHE,35.04933333333334,47.93366666666667
+LFW,lfw_021,Uneven,0,whole crop,Input,0.0,66.2279
+LFW,lfw_021,Uneven,0,whole crop,CLAHE,24.315133333333332,54.00083333333333
+LFW,lfw_021,Uneven,0,whole crop,Face-aware CLAHE,24.315133333333332,54.00083333333333
+LFW,lfw_022,Dark,0,whole crop,Input,0.0,46.7025
+LFW,lfw_022,Dark,0,whole crop,CLAHE,32.6192,14.9709
+LFW,lfw_022,Dark,0,whole crop,Face-aware CLAHE,32.6192,14.9709
+LFW,lfw_022,Bright,0,whole crop,Input,0.0,98.3913
+LFW,lfw_022,Bright,0,whole crop,CLAHE,11.8129,100.55493333333334
+LFW,lfw_022,Bright,0,whole crop,Face-aware CLAHE,11.8129,100.55493333333334
+LFW,lfw_022,Low contrast,0,whole crop,Input,0.0,22.1175
+LFW,lfw_022,Low contrast,0,whole crop,CLAHE,44.33716666666667,60.78993333333333
+LFW,lfw_022,Low contrast,0,whole crop,Face-aware CLAHE,44.33716666666667,60.78993333333333
+LFW,lfw_022,Uneven,0,whole crop,Input,0.0,57.4839
+LFW,lfw_022,Uneven,0,whole crop,CLAHE,20.428266666666666,46.2569
+LFW,lfw_022,Uneven,0,whole crop,Face-aware CLAHE,20.428266666666666,46.2569
+LFW,lfw_023,Dark,1,whole crop,Input,0.0,57.192
+LFW,lfw_023,Dark,1,whole crop,CLAHE,39.714866666666666,18.296866666666666
+LFW,lfw_023,Dark,1,whole crop,Face-aware CLAHE,10.0344,47.16
+LFW,lfw_023,Bright,1,whole crop,Input,0.0,94.1556
+LFW,lfw_023,Bright,1,whole crop,CLAHE,9.023566666666667,94.76223333333333
+LFW,lfw_023,Bright,1,whole crop,Face-aware CLAHE,1.9304666666666668,93.89513333333333
+LFW,lfw_023,Low contrast,1,whole crop,Input,0.0,20.8842
+LFW,lfw_023,Low contrast,1,whole crop,CLAHE,52.26,58.471266666666665
+LFW,lfw_023,Low contrast,1,whole crop,Face-aware CLAHE,13.1845,25.179966666666665
+LFW,lfw_023,Uneven,0,whole crop,Input,0.0,62.1408
+LFW,lfw_023,Uneven,0,whole crop,CLAHE,25.341433333333335,50.72983333333333
+LFW,lfw_023,Uneven,0,whole crop,Face-aware CLAHE,25.341433333333335,50.72983333333333
+LFW,lfw_024,Dark,1,whole crop,Input,0.0,54.067
+LFW,lfw_024,Dark,1,whole crop,CLAHE,44.2071,13.460633333333334
+LFW,lfw_024,Dark,1,whole crop,Face-aware CLAHE,15.361333333333333,38.7388
+LFW,lfw_024,Bright,1,whole crop,Input,0.0,95.3273
+LFW,lfw_024,Bright,1,whole crop,CLAHE,12.4337,96.94666666666667
+LFW,lfw_024,Bright,1,whole crop,Face-aware CLAHE,6.0134,96.93276666666667
+LFW,lfw_024,Low contrast,1,whole crop,Input,0.0,22.9346
+LFW,lfw_024,Low contrast,1,whole crop,CLAHE,67.10563333333333,76.44523333333333
+LFW,lfw_024,Low contrast,1,whole crop,Face-aware CLAHE,25.99116666666667,38.88316666666667
+LFW,lfw_024,Uneven,1,whole crop,Input,0.0,57.4063
+LFW,lfw_024,Uneven,1,whole crop,CLAHE,19.147366666666667,46.504533333333335
+LFW,lfw_024,Uneven,1,whole crop,Face-aware CLAHE,5.1111,53.60026666666667
+LFW,lfw_025,Dark,1,whole crop,Input,0.0,67.0567
+LFW,lfw_025,Dark,1,whole crop,CLAHE,36.9346,30.9655
+LFW,lfw_025,Dark,1,whole crop,Face-aware CLAHE,7.323,59.77276666666667
+LFW,lfw_025,Bright,1,whole crop,Input,0.0,80.6214
+LFW,lfw_025,Bright,1,whole crop,CLAHE,10.454966666666667,85.92496666666666
+LFW,lfw_025,Bright,1,whole crop,Face-aware CLAHE,2.8938,82.35833333333333
+LFW,lfw_025,Low contrast,1,whole crop,Input,0.0,30.5301
+LFW,lfw_025,Low contrast,1,whole crop,CLAHE,34.5652,33.2271
+LFW,lfw_025,Low contrast,1,whole crop,Face-aware CLAHE,7.8266,29.740233333333332
+LFW,lfw_025,Uneven,1,whole crop,Input,0.0,59.4603
+LFW,lfw_025,Uneven,1,whole crop,CLAHE,17.718333333333334,46.1299
+LFW,lfw_025,Uneven,1,whole crop,Face-aware CLAHE,2.3259,57.536
+LFW,lfw_026,Dark,1,whole crop,Input,0.0,51.5597
+LFW,lfw_026,Dark,1,whole crop,CLAHE,31.163133333333334,21.159833333333335
+LFW,lfw_026,Dark,1,whole crop,Face-aware CLAHE,9.4415,42.12233333333333
+LFW,lfw_026,Bright,1,whole crop,Input,0.0,93.5107
+LFW,lfw_026,Bright,1,whole crop,CLAHE,13.9798,97.8341
+LFW,lfw_026,Bright,1,whole crop,Face-aware CLAHE,4.137833333333333,94.5916
+LFW,lfw_026,Low contrast,1,whole crop,Input,0.0,25.2293
+LFW,lfw_026,Low contrast,1,whole crop,CLAHE,41.289,53.721833333333336
+LFW,lfw_026,Low contrast,1,whole crop,Face-aware CLAHE,12.480766666666666,30.7534
+LFW,lfw_026,Uneven,1,whole crop,Input,0.0,57.9484
+LFW,lfw_026,Uneven,1,whole crop,CLAHE,20.9599,43.250233333333334
+LFW,lfw_026,Uneven,1,whole crop,Face-aware CLAHE,6.4417333333333335,52.3222
+LFW,lfw_027,Dark,1,whole crop,Input,0.0,57.3085
+LFW,lfw_027,Dark,1,whole crop,CLAHE,45.62526666666667,12.614033333333333
+LFW,lfw_027,Dark,1,whole crop,Face-aware CLAHE,14.181833333333334,43.12906666666667
+LFW,lfw_027,Bright,1,whole crop,Input,0.0,98.7934
+LFW,lfw_027,Bright,1,whole crop,CLAHE,10.152433333333333,97.3311
+LFW,lfw_027,Bright,1,whole crop,Face-aware CLAHE,3.2485333333333335,99.1688
+LFW,lfw_027,Low contrast,1,whole crop,Input,0.0,16.0957
+LFW,lfw_027,Low contrast,1,whole crop,CLAHE,68.5931,74.66033333333333
+LFW,lfw_027,Low contrast,1,whole crop,Face-aware CLAHE,20.970266666666667,28.078766666666667
+LFW,lfw_027,Uneven,0,whole crop,Input,0.0,61.3535
+LFW,lfw_027,Uneven,0,whole crop,CLAHE,29.9918,52.847833333333334
+LFW,lfw_027,Uneven,0,whole crop,Face-aware CLAHE,29.9918,52.847833333333334
+LFW,lfw_028,Dark,1,whole crop,Input,0.0,48.2002
+LFW,lfw_028,Dark,1,whole crop,CLAHE,39.5511,10.0429
+LFW,lfw_028,Dark,1,whole crop,Face-aware CLAHE,9.577366666666666,38.63523333333333
+LFW,lfw_028,Bright,1,whole crop,Input,0.0,99.8246
+LFW,lfw_028,Bright,1,whole crop,CLAHE,19.229366666666667,113.75483333333334
+LFW,lfw_028,Bright,1,whole crop,Face-aware CLAHE,6.436766666666666,105.0827
+LFW,lfw_028,Low contrast,1,whole crop,Input,0.0,17.7868
+LFW,lfw_028,Low contrast,1,whole crop,CLAHE,72.9697,88.48676666666667
+LFW,lfw_028,Low contrast,1,whole crop,Face-aware CLAHE,18.683066666666665,34.498133333333335
+LFW,lfw_028,Uneven,0,whole crop,Input,0.0,56.1054
+LFW,lfw_028,Uneven,0,whole crop,CLAHE,30.333366666666667,51.451366666666665
+LFW,lfw_028,Uneven,0,whole crop,Face-aware CLAHE,30.333366666666667,51.451366666666665
+LFW,lfw_029,Dark,1,whole crop,Input,0.0,48.3975
+LFW,lfw_029,Dark,1,whole crop,CLAHE,30.538033333333335,18.613733333333332
+LFW,lfw_029,Dark,1,whole crop,Face-aware CLAHE,8.363833333333334,40.10613333333333
+LFW,lfw_029,Bright,1,whole crop,Input,0.0,93.264
+LFW,lfw_029,Bright,1,whole crop,CLAHE,22.405933333333333,107.57073333333334
+LFW,lfw_029,Bright,1,whole crop,Face-aware CLAHE,9.1091,99.72196666666666
+LFW,lfw_029,Low contrast,1,whole crop,Input,0.0,30.3993
+LFW,lfw_029,Low contrast,1,whole crop,CLAHE,44.3513,59.659
+LFW,lfw_029,Low contrast,1,whole crop,Face-aware CLAHE,15.127333333333333,38.3471
+LFW,lfw_029,Uneven,1,whole crop,Input,0.0,51.1601
+LFW,lfw_029,Uneven,1,whole crop,CLAHE,16.520066666666665,40.674033333333334
+LFW,lfw_029,Uneven,1,whole crop,Face-aware CLAHE,3.871966666666667,48.0186
+LFW,lfw_030,Dark,0,whole crop,Input,0.0,62.3396
+LFW,lfw_030,Dark,0,whole crop,CLAHE,43.3429,19.853166666666667
+LFW,lfw_030,Dark,0,whole crop,Face-aware CLAHE,43.3429,19.853166666666667
+LFW,lfw_030,Bright,0,whole crop,Input,0.0,91.1093
+LFW,lfw_030,Bright,0,whole crop,CLAHE,10.902133333333333,87.72056666666667
+LFW,lfw_030,Bright,0,whole crop,Face-aware CLAHE,10.902133333333333,87.72056666666667
+LFW,lfw_030,Low contrast,0,whole crop,Input,0.0,20.1674
+LFW,lfw_030,Low contrast,0,whole crop,CLAHE,56.697266666666664,58.885933333333334
+LFW,lfw_030,Low contrast,0,whole crop,Face-aware CLAHE,56.697266666666664,58.885933333333334
+LFW,lfw_030,Uneven,0,whole crop,Input,0.0,64.6562
+LFW,lfw_030,Uneven,0,whole crop,CLAHE,24.329166666666666,52.1303
+LFW,lfw_030,Uneven,0,whole crop,Face-aware CLAHE,24.329166666666666,52.1303
+LFW,lfw_031,Dark,1,whole crop,Input,0.0,37.0058
+LFW,lfw_031,Dark,1,whole crop,CLAHE,32.234,8.724133333333333
+LFW,lfw_031,Dark,1,whole crop,Face-aware CLAHE,8.1834,29.0778
+LFW,lfw_031,Bright,1,whole crop,Input,0.0,99.9694
+LFW,lfw_031,Bright,1,whole crop,CLAHE,22.0887,114.6565
+LFW,lfw_031,Bright,1,whole crop,Face-aware CLAHE,9.135366666666666,107.30263333333333
+LFW,lfw_031,Low contrast,1,whole crop,Input,0.0,28.2544
+LFW,lfw_031,Low contrast,1,whole crop,CLAHE,53.478766666666665,80.0855
+LFW,lfw_031,Low contrast,1,whole crop,Face-aware CLAHE,15.854266666666666,42.88506666666667
+LFW,lfw_031,Uneven,0,whole crop,Input,0.0,47.4918
+LFW,lfw_031,Uneven,0,whole crop,CLAHE,22.0058,39.0402
+LFW,lfw_031,Uneven,0,whole crop,Face-aware CLAHE,22.0058,39.0402
+LFW,lfw_032,Dark,0,whole crop,Input,0.0,71.3743
+LFW,lfw_032,Dark,0,whole crop,CLAHE,45.9006,25.870633333333334
+LFW,lfw_032,Dark,0,whole crop,Face-aware CLAHE,45.9006,25.870633333333334
+LFW,lfw_032,Bright,0,whole crop,Input,0.0,89.6221
+LFW,lfw_032,Bright,0,whole crop,CLAHE,6.029933333333333,84.88063333333334
+LFW,lfw_032,Bright,0,whole crop,Face-aware CLAHE,6.029933333333333,84.88063333333334
+LFW,lfw_032,Low contrast,0,whole crop,Input,0.0,18.1019
+LFW,lfw_032,Low contrast,0,whole crop,CLAHE,52.67016666666667,44.703
+LFW,lfw_032,Low contrast,0,whole crop,Face-aware CLAHE,52.67016666666667,44.703
+LFW,lfw_032,Uneven,0,whole crop,Input,0.0,68.7155
+LFW,lfw_032,Uneven,0,whole crop,CLAHE,23.5814,53.7251
+LFW,lfw_032,Uneven,0,whole crop,Face-aware CLAHE,23.5814,53.7251
+LFW,lfw_033,Dark,1,whole crop,Input,0.0,48.8265
+LFW,lfw_033,Dark,1,whole crop,CLAHE,32.242466666666665,17.5409
+LFW,lfw_033,Dark,1,whole crop,Face-aware CLAHE,10.4236,38.51916666666666
+LFW,lfw_033,Bright,1,whole crop,Input,0.0,97.2172
+LFW,lfw_033,Bright,1,whole crop,CLAHE,15.735466666666667,101.03826666666667
+LFW,lfw_033,Bright,1,whole crop,Face-aware CLAHE,6.8091333333333335,100.41526666666667
+LFW,lfw_033,Low contrast,1,whole crop,Input,0.0,23.9999
+LFW,lfw_033,Low contrast,1,whole crop,CLAHE,43.50306666666667,57.82683333333333
+LFW,lfw_033,Low contrast,1,whole crop,Face-aware CLAHE,15.989033333333333,33.49486666666667
+LFW,lfw_033,Uneven,1,whole crop,Input,0.0,57.0888
+LFW,lfw_033,Uneven,1,whole crop,CLAHE,19.088333333333335,45.19193333333333
+LFW,lfw_033,Uneven,1,whole crop,Face-aware CLAHE,6.237833333333334,52.13276666666667
+LFW,lfw_034,Dark,1,whole crop,Input,0.0,74.1972
+LFW,lfw_034,Dark,1,whole crop,CLAHE,38.97933333333334,35.397933333333334
+LFW,lfw_034,Dark,1,whole crop,Face-aware CLAHE,11.218066666666667,63.025933333333334
+LFW,lfw_034,Bright,1,whole crop,Input,0.0,73.4864
+LFW,lfw_034,Bright,1,whole crop,CLAHE,11.409066666666666,80.74693333333333
+LFW,lfw_034,Bright,1,whole crop,Face-aware CLAHE,6.0986666666666665,78.16313333333333
+LFW,lfw_034,Low contrast,1,whole crop,Input,0.0,32.9668
+LFW,lfw_034,Low contrast,1,whole crop,CLAHE,35.07436666666667,30.4863
+LFW,lfw_034,Low contrast,1,whole crop,Face-aware CLAHE,12.343866666666667,33.467533333333336
+LFW,lfw_034,Uneven,1,whole crop,Input,0.0,59.8922
+LFW,lfw_034,Uneven,1,whole crop,CLAHE,22.482433333333333,42.110033333333334
+LFW,lfw_034,Uneven,1,whole crop,Face-aware CLAHE,4.709333333333333,56.58206666666667
+LFW,lfw_035,Dark,0,whole crop,Input,0.0,64.8513
+LFW,lfw_035,Dark,0,whole crop,CLAHE,41.6043,23.864333333333335
+LFW,lfw_035,Dark,0,whole crop,Face-aware CLAHE,41.6043,23.864333333333335
+LFW,lfw_035,Bright,0,whole crop,Input,0.0,91.6912
+LFW,lfw_035,Bright,0,whole crop,CLAHE,7.561266666666667,87.13926666666667
+LFW,lfw_035,Bright,0,whole crop,Face-aware CLAHE,7.561266666666667,87.13926666666667
+LFW,lfw_035,Low contrast,0,whole crop,Input,0.0,17.7539
+LFW,lfw_035,Low contrast,0,whole crop,CLAHE,49.99066666666667,48.4701
+LFW,lfw_035,Low contrast,0,whole crop,Face-aware CLAHE,49.99066666666667,48.4701
+LFW,lfw_035,Uneven,0,whole crop,Input,0.0,65.7915
+LFW,lfw_035,Uneven,0,whole crop,CLAHE,21.530466666666666,50.50416666666667
+LFW,lfw_035,Uneven,0,whole crop,Face-aware CLAHE,21.530466666666666,50.50416666666667
+LFW,lfw_036,Dark,1,whole crop,Input,0.0,58.8497
+LFW,lfw_036,Dark,1,whole crop,CLAHE,33.1559,27.060266666666667
+LFW,lfw_036,Dark,1,whole crop,Face-aware CLAHE,8.259533333333334,50.944766666666666
+LFW,lfw_036,Bright,1,whole crop,Input,0.0,84.1573
+LFW,lfw_036,Bright,1,whole crop,CLAHE,12.288433333333334,89.2424
+LFW,lfw_036,Bright,1,whole crop,Face-aware CLAHE,6.592766666666667,88.11426666666667
+LFW,lfw_036,Low contrast,1,whole crop,Input,0.0,33.2701
+LFW,lfw_036,Low contrast,1,whole crop,CLAHE,36.9482,43.97463333333334
+LFW,lfw_036,Low contrast,1,whole crop,Face-aware CLAHE,11.987333333333334,36.853833333333334
+LFW,lfw_036,Uneven,1,whole crop,Input,0.0,52.1941
+LFW,lfw_036,Uneven,1,whole crop,CLAHE,17.4509,38.1214
+LFW,lfw_036,Uneven,1,whole crop,Face-aware CLAHE,5.096133333333333,48.094433333333335
+LFW,lfw_037,Dark,1,whole crop,Input,0.0,64.3229
+LFW,lfw_037,Dark,1,whole crop,CLAHE,38.80676666666667,26.321
+LFW,lfw_037,Dark,1,whole crop,Face-aware CLAHE,9.461966666666667,54.88186666666667
+LFW,lfw_037,Bright,1,whole crop,Input,0.0,89.422
+LFW,lfw_037,Bright,1,whole crop,CLAHE,9.2588,85.02353333333333
+LFW,lfw_037,Bright,1,whole crop,Face-aware CLAHE,2.7331,88.6943
+LFW,lfw_037,Low contrast,1,whole crop,Input,0.0,22.6569
+LFW,lfw_037,Low contrast,1,whole crop,CLAHE,42.24666666666667,42.314366666666665
+LFW,lfw_037,Low contrast,1,whole crop,Face-aware CLAHE,10.903366666666667,23.205266666666667
+LFW,lfw_037,Uneven,1,whole crop,Input,0.0,68.9926
+LFW,lfw_037,Uneven,1,whole crop,CLAHE,24.1974,50.91546666666667
+LFW,lfw_037,Uneven,1,whole crop,Face-aware CLAHE,6.0107,63.490233333333336
+LFW,lfw_038,Dark,1,whole crop,Input,0.0,74.0255
+LFW,lfw_038,Dark,1,whole crop,CLAHE,41.61953333333334,33.0051
+LFW,lfw_038,Dark,1,whole crop,Face-aware CLAHE,12.286566666666667,61.8214
+LFW,lfw_038,Bright,1,whole crop,Input,0.0,78.7674
+LFW,lfw_038,Bright,1,whole crop,CLAHE,6.4474,78.4936
+LFW,lfw_038,Bright,1,whole crop,Face-aware CLAHE,3.4583,78.9103
+LFW,lfw_038,Low contrast,1,whole crop,Input,0.0,26.9325
+LFW,lfw_038,Low contrast,1,whole crop,CLAHE,41.7704,35.67896666666667
+LFW,lfw_038,Low contrast,1,whole crop,Face-aware CLAHE,13.906866666666666,28.4559
+LFW,lfw_038,Uneven,1,whole crop,Input,0.0,63.9019
+LFW,lfw_038,Uneven,1,whole crop,CLAHE,18.7629,47.1642
+LFW,lfw_038,Uneven,1,whole crop,Face-aware CLAHE,5.6578333333333335,58.66486666666667
+LFW,lfw_039,Dark,1,whole crop,Input,0.0,53.2904
+LFW,lfw_039,Dark,1,whole crop,CLAHE,33.69363333333333,20.0373
+LFW,lfw_039,Dark,1,whole crop,Face-aware CLAHE,7.426333333333333,45.87233333333333
+LFW,lfw_039,Bright,1,whole crop,Input,0.0,92.1992
+LFW,lfw_039,Bright,1,whole crop,CLAHE,16.505966666666666,101.8217
+LFW,lfw_039,Bright,1,whole crop,Face-aware CLAHE,5.5461,96.15383333333334
+LFW,lfw_039,Low contrast,1,whole crop,Input,0.0,26.5266
+LFW,lfw_039,Low contrast,1,whole crop,CLAHE,41.56303333333334,51.241566666666664
+LFW,lfw_039,Low contrast,1,whole crop,Face-aware CLAHE,10.4842,30.6916
+LFW,lfw_039,Uneven,0,whole crop,Input,0.0,56.2122
+LFW,lfw_039,Uneven,0,whole crop,CLAHE,20.2181,45.38936666666667
+LFW,lfw_039,Uneven,0,whole crop,Face-aware CLAHE,20.2181,45.38936666666667
+LFW,lfw_040,Dark,1,whole crop,Input,0.0,43.8487
+LFW,lfw_040,Dark,1,whole crop,CLAHE,29.6329,14.540533333333334
+LFW,lfw_040,Dark,1,whole crop,Face-aware CLAHE,10.325366666666667,33.577133333333336
+LFW,lfw_040,Bright,1,whole crop,Input,0.0,96.5576
+LFW,lfw_040,Bright,1,whole crop,CLAHE,27.728233333333332,117.6327
+LFW,lfw_040,Bright,1,whole crop,Face-aware CLAHE,17.034333333333333,111.55286666666667
+LFW,lfw_040,Low contrast,1,whole crop,Input,0.0,30.1349
+LFW,lfw_040,Low contrast,1,whole crop,CLAHE,47.3468,66.6517
+LFW,lfw_040,Low contrast,1,whole crop,Face-aware CLAHE,21.548866666666665,45.082033333333335
+LFW,lfw_040,Uneven,1,whole crop,Input,0.0,50.7982
+LFW,lfw_040,Uneven,1,whole crop,CLAHE,20.850166666666667,41.2647
+LFW,lfw_040,Uneven,1,whole crop,Face-aware CLAHE,6.098433333333333,46.12696666666667
+LFW,lfw_041,Dark,1,whole crop,Input,0.0,65.4461
+LFW,lfw_041,Dark,1,whole crop,CLAHE,43.068333333333335,22.938833333333335
+LFW,lfw_041,Dark,1,whole crop,Face-aware CLAHE,11.9302,53.53216666666667
+LFW,lfw_041,Bright,1,whole crop,Input,0.0,87.8424
+LFW,lfw_041,Bright,1,whole crop,CLAHE,11.1967,88.18043333333334
+LFW,lfw_041,Bright,1,whole crop,Face-aware CLAHE,4.735,89.11353333333334
+LFW,lfw_041,Low contrast,1,whole crop,Input,0.0,23.2079
+LFW,lfw_041,Low contrast,1,whole crop,CLAHE,50.59473333333333,49.11096666666667
+LFW,lfw_041,Low contrast,1,whole crop,Face-aware CLAHE,14.288666666666666,24.650233333333333
+LFW,lfw_041,Uneven,1,whole crop,Input,0.0,63.0629
+LFW,lfw_041,Uneven,1,whole crop,CLAHE,21.524966666666668,48.913066666666666
+LFW,lfw_041,Uneven,1,whole crop,Face-aware CLAHE,6.867466666666667,57.3237
+LFW,lfw_042,Dark,1,whole crop,Input,0.0,64.6563
+LFW,lfw_042,Dark,1,whole crop,CLAHE,46.64876666666667,18.8202
+LFW,lfw_042,Dark,1,whole crop,Face-aware CLAHE,22.559266666666666,42.10176666666667
+LFW,lfw_042,Bright,1,whole crop,Input,0.0,93.59
+LFW,lfw_042,Bright,1,whole crop,CLAHE,9.4072,94.7362
+LFW,lfw_042,Bright,1,whole crop,Face-aware CLAHE,4.6013,94.47443333333334
+LFW,lfw_042,Low contrast,1,whole crop,Input,0.0,18.3049
+LFW,lfw_042,Low contrast,1,whole crop,CLAHE,69.84203333333333,68.53833333333333
+LFW,lfw_042,Low contrast,1,whole crop,Face-aware CLAHE,35.917566666666666,39.65813333333333
+LFW,lfw_042,Uneven,1,whole crop,Input,0.0,66.0347
+LFW,lfw_042,Uneven,1,whole crop,CLAHE,31.235766666666667,51.7762
+LFW,lfw_042,Uneven,1,whole crop,Face-aware CLAHE,13.718933333333334,56.4377
+LFW,lfw_043,Dark,1,whole crop,Input,0.0,48.6891
+LFW,lfw_043,Dark,1,whole crop,CLAHE,34.47516666666667,16.091066666666666
+LFW,lfw_043,Dark,1,whole crop,Face-aware CLAHE,13.420233333333334,35.2748
+LFW,lfw_043,Bright,1,whole crop,Input,0.0,97.8732
+LFW,lfw_043,Bright,1,whole crop,CLAHE,13.7705,101.1263
+LFW,lfw_043,Bright,1,whole crop,Face-aware CLAHE,6.196733333333333,99.39166666666667
+LFW,lfw_043,Low contrast,1,whole crop,Input,0.0,21.8351
+LFW,lfw_043,Low contrast,1,whole crop,CLAHE,53.63133333333333,68.5413
+LFW,lfw_043,Low contrast,1,whole crop,Face-aware CLAHE,23.0883,41.9168
+LFW,lfw_043,Uneven,1,whole crop,Input,0.0,57.7692
+LFW,lfw_043,Uneven,1,whole crop,CLAHE,19.797766666666668,46.785833333333336
+LFW,lfw_043,Uneven,1,whole crop,Face-aware CLAHE,6.769566666666667,53.06796666666666
+LFW,lfw_044,Dark,0,whole crop,Input,0.0,79.6965
+LFW,lfw_044,Dark,0,whole crop,CLAHE,43.1684,36.71443333333333
+LFW,lfw_044,Dark,0,whole crop,Face-aware CLAHE,43.1684,36.71443333333333
+LFW,lfw_044,Bright,0,whole crop,Input,0.0,79.6714
+LFW,lfw_044,Bright,0,whole crop,CLAHE,5.5212,75.4022
+LFW,lfw_044,Bright,0,whole crop,Face-aware CLAHE,5.5212,75.4022
+LFW,lfw_044,Low contrast,0,whole crop,Input,0.0,22.3593
+LFW,lfw_044,Low contrast,0,whole crop,CLAHE,48.05316666666667,32.67893333333333
+LFW,lfw_044,Low contrast,0,whole crop,Face-aware CLAHE,48.05316666666667,32.67893333333333
+LFW,lfw_044,Uneven,0,whole crop,Input,0.0,71.3609
+LFW,lfw_044,Uneven,0,whole crop,CLAHE,28.41,49.44383333333333
+LFW,lfw_044,Uneven,0,whole crop,Face-aware CLAHE,28.41,49.44383333333333
+LFW,lfw_045,Dark,1,whole crop,Input,0.0,53.5541
+LFW,lfw_045,Dark,1,whole crop,CLAHE,42.6093,12.981733333333333
+LFW,lfw_045,Dark,1,whole crop,Face-aware CLAHE,15.136066666666666,38.631233333333334
+LFW,lfw_045,Bright,1,whole crop,Input,0.0,96.1692
+LFW,lfw_045,Bright,1,whole crop,CLAHE,9.238933333333334,97.17593333333333
+LFW,lfw_045,Bright,1,whole crop,Face-aware CLAHE,4.520966666666666,97.3663
+LFW,lfw_045,Low contrast,1,whole crop,Input,0.0,23.8591
+LFW,lfw_045,Low contrast,1,whole crop,CLAHE,56.79026666666667,66.58876666666667
+LFW,lfw_045,Low contrast,1,whole crop,Face-aware CLAHE,21.171666666666667,34.558233333333334
+LFW,lfw_045,Uneven,1,whole crop,Input,0.0,58.6397
+LFW,lfw_045,Uneven,1,whole crop,CLAHE,26.7134,45.936766666666664
+LFW,lfw_045,Uneven,1,whole crop,Face-aware CLAHE,8.186766666666667,53.028333333333336
+LFW,lfw_046,Dark,1,whole crop,Input,0.0,40.2147
+LFW,lfw_046,Dark,1,whole crop,CLAHE,29.955966666666665,14.294333333333332
+LFW,lfw_046,Dark,1,whole crop,Face-aware CLAHE,8.617433333333333,32.12153333333333
+LFW,lfw_046,Bright,1,whole crop,Input,0.0,96.4892
+LFW,lfw_046,Bright,1,whole crop,CLAHE,23.15276666666667,113.6783
+LFW,lfw_046,Bright,1,whole crop,Face-aware CLAHE,12.7014,107.54273333333333
+LFW,lfw_046,Low contrast,1,whole crop,Input,0.0,32.1783
+LFW,lfw_046,Low contrast,1,whole crop,CLAHE,46.61816666666667,69.82333333333334
+LFW,lfw_046,Low contrast,1,whole crop,Face-aware CLAHE,17.630466666666667,46.0059
+LFW,lfw_046,Uneven,1,whole crop,Input,0.0,46.249
+LFW,lfw_046,Uneven,1,whole crop,CLAHE,18.819666666666667,35.760733333333334
+LFW,lfw_046,Uneven,1,whole crop,Face-aware CLAHE,4.310066666666667,42.791
+LFW,lfw_047,Dark,0,whole crop,Input,0.0,81.5069
+LFW,lfw_047,Dark,0,whole crop,CLAHE,56.06706666666667,25.654566666666668
+LFW,lfw_047,Dark,0,whole crop,Face-aware CLAHE,56.06706666666667,25.654566666666668
+LFW,lfw_047,Bright,0,whole crop,Input,0.0,76.2608
+LFW,lfw_047,Bright,0,whole crop,CLAHE,4.327233333333333,75.19956666666667
+LFW,lfw_047,Bright,0,whole crop,Face-aware CLAHE,4.327233333333333,75.19956666666667
+LFW,lfw_047,Low contrast,0,whole crop,Input,0.0,26.1627
+LFW,lfw_047,Low contrast,0,whole crop,CLAHE,61.8012,43.793366666666664
+LFW,lfw_047,Low contrast,0,whole crop,Face-aware CLAHE,61.8012,43.793366666666664
+LFW,lfw_047,Uneven,0,whole crop,Input,0.0,69.8001
+LFW,lfw_047,Uneven,0,whole crop,CLAHE,25.0199,53.68866666666667
+LFW,lfw_047,Uneven,0,whole crop,Face-aware CLAHE,25.0199,53.68866666666667
+LFW,lfw_048,Dark,1,whole crop,Input,0.0,61.0765
+LFW,lfw_048,Dark,1,whole crop,CLAHE,37.205133333333336,24.319166666666668
+LFW,lfw_048,Dark,1,whole crop,Face-aware CLAHE,13.619333333333334,47.4841
+LFW,lfw_048,Bright,1,whole crop,Input,0.0,91.749
+LFW,lfw_048,Bright,1,whole crop,CLAHE,11.922766666666666,92.61596666666667
+LFW,lfw_048,Bright,1,whole crop,Face-aware CLAHE,5.190966666666666,92.87356666666666
+LFW,lfw_048,Low contrast,1,whole crop,Input,0.0,20.2495
+LFW,lfw_048,Low contrast,1,whole crop,CLAHE,50.7545,53.4326
+LFW,lfw_048,Low contrast,1,whole crop,Face-aware CLAHE,20.3175,31.456666666666667
+LFW,lfw_048,Uneven,1,whole crop,Input,0.0,63.3839
+LFW,lfw_048,Uneven,1,whole crop,CLAHE,16.062833333333334,50.561733333333336
+LFW,lfw_048,Uneven,1,whole crop,Face-aware CLAHE,4.4279,59.67086666666667
+LFW,lfw_049,Dark,1,whole crop,Input,0.0,52.2162
+LFW,lfw_049,Dark,1,whole crop,CLAHE,36.28066666666667,18.26406666666667
+LFW,lfw_049,Dark,1,whole crop,Face-aware CLAHE,10.123133333333334,42.13673333333333
+LFW,lfw_049,Bright,1,whole crop,Input,0.0,94.5799
+LFW,lfw_049,Bright,1,whole crop,CLAHE,9.9993,93.63913333333333
+LFW,lfw_049,Bright,1,whole crop,Face-aware CLAHE,3.995,94.08463333333333
+LFW,lfw_049,Low contrast,1,whole crop,Input,0.0,23.744
+LFW,lfw_049,Low contrast,1,whole crop,CLAHE,51.72156666666667,63.8485
+LFW,lfw_049,Low contrast,1,whole crop,Face-aware CLAHE,14.81,32.7898
+LFW,lfw_049,Uneven,1,whole crop,Input,0.0,61.4552
+LFW,lfw_049,Uneven,1,whole crop,CLAHE,18.315633333333334,47.65036666666666
+LFW,lfw_049,Uneven,1,whole crop,Face-aware CLAHE,4.617233333333333,57.12356666666667
+LFW,lfw_050,Dark,1,whole crop,Input,0.0,69.8615
+LFW,lfw_050,Dark,1,whole crop,CLAHE,47.785133333333334,22.890833333333333
+LFW,lfw_050,Dark,1,whole crop,Face-aware CLAHE,11.819333333333333,58.073033333333335
+LFW,lfw_050,Bright,1,whole crop,Input,0.0,82.8472
+LFW,lfw_050,Bright,1,whole crop,CLAHE,7.752966666666667,82.5043
+LFW,lfw_050,Bright,1,whole crop,Face-aware CLAHE,2.2285666666666666,82.33736666666667
+LFW,lfw_050,Low contrast,1,whole crop,Input,0.0,25.4025
+LFW,lfw_050,Low contrast,1,whole crop,CLAHE,49.7576,44.203633333333336
+LFW,lfw_050,Low contrast,1,whole crop,Face-aware CLAHE,11.410066666666667,21.476033333333334
+LFW,lfw_050,Uneven,1,whole crop,Input,0.0,64.4476
+LFW,lfw_050,Uneven,1,whole crop,CLAHE,22.538166666666665,50.301633333333335
+LFW,lfw_050,Uneven,1,whole crop,Face-aware CLAHE,4.3609,60.85836666666667
+LFW,lfw_051,Dark,1,whole crop,Input,0.0,60.1473
+LFW,lfw_051,Dark,1,whole crop,CLAHE,38.03386666666667,23.0363
+LFW,lfw_051,Dark,1,whole crop,Face-aware CLAHE,14.030366666666668,46.15206666666667
+LFW,lfw_051,Bright,1,whole crop,Input,0.0,92.4294
+LFW,lfw_051,Bright,1,whole crop,CLAHE,9.616033333333334,92.12016666666666
+LFW,lfw_051,Bright,1,whole crop,Face-aware CLAHE,5.958833333333334,92.7109
+LFW,lfw_051,Low contrast,1,whole crop,Input,0.0,22.0667
+LFW,lfw_051,Low contrast,1,whole crop,CLAHE,47.8426,51.3417
+LFW,lfw_051,Low contrast,1,whole crop,Face-aware CLAHE,19.468066666666665,31.71923333333333
+LFW,lfw_051,Uneven,1,whole crop,Input,0.0,62.0652
+LFW,lfw_051,Uneven,1,whole crop,CLAHE,20.765066666666666,46.46066666666667
+LFW,lfw_051,Uneven,1,whole crop,Face-aware CLAHE,6.768933333333333,56.441
+LFW,lfw_052,Dark,0,whole crop,Input,0.0,55.135
+LFW,lfw_052,Dark,0,whole crop,CLAHE,35.51096666666667,21.391033333333333
+LFW,lfw_052,Dark,0,whole crop,Face-aware CLAHE,35.51096666666667,21.391033333333333
+LFW,lfw_052,Bright,0,whole crop,Input,0.0,93.895
+LFW,lfw_052,Bright,0,whole crop,CLAHE,10.6082,95.9642
+LFW,lfw_052,Bright,0,whole crop,Face-aware CLAHE,10.6082,95.9642
+LFW,lfw_052,Low contrast,0,whole crop,Input,0.0,23.9874
+LFW,lfw_052,Low contrast,0,whole crop,CLAHE,41.20206666666667,49.54346666666667
+LFW,lfw_052,Low contrast,0,whole crop,Face-aware CLAHE,41.20206666666667,49.54346666666667
+LFW,lfw_052,Uneven,1,whole crop,Input,0.0,61.1276
+LFW,lfw_052,Uneven,1,whole crop,CLAHE,24.1338,48.6338
+LFW,lfw_052,Uneven,1,whole crop,Face-aware CLAHE,4.9727,57.23863333333333
+LFW,lfw_053,Dark,1,whole crop,Input,0.0,57.2
+LFW,lfw_053,Dark,1,whole crop,CLAHE,35.59043333333333,22.459633333333333
+LFW,lfw_053,Dark,1,whole crop,Face-aware CLAHE,10.8975,46.408366666666666
+LFW,lfw_053,Bright,1,whole crop,Input,0.0,92.6742
+LFW,lfw_053,Bright,1,whole crop,CLAHE,12.978633333333333,97.15383333333334
+LFW,lfw_053,Bright,1,whole crop,Face-aware CLAHE,6.110166666666666,95.3167
+LFW,lfw_053,Low contrast,1,whole crop,Input,0.0,24.8778
+LFW,lfw_053,Low contrast,1,whole crop,CLAHE,43.218333333333334,49.318666666666665
+LFW,lfw_053,Low contrast,1,whole crop,Face-aware CLAHE,15.963833333333334,32.3973
+LFW,lfw_053,Uneven,1,whole crop,Input,0.0,60.4956
+LFW,lfw_053,Uneven,1,whole crop,CLAHE,23.2488,44.50273333333333
+LFW,lfw_053,Uneven,1,whole crop,Face-aware CLAHE,6.805366666666667,54.4145
+LFW,lfw_054,Dark,0,whole crop,Input,0.0,59.4426
+LFW,lfw_054,Dark,0,whole crop,CLAHE,36.74163333333333,24.729166666666668
+LFW,lfw_054,Dark,0,whole crop,Face-aware CLAHE,36.74163333333333,24.729166666666668
+LFW,lfw_054,Bright,0,whole crop,Input,0.0,91.3962
+LFW,lfw_054,Bright,0,whole crop,CLAHE,10.266766666666667,89.02596666666666
+LFW,lfw_054,Bright,0,whole crop,Face-aware CLAHE,10.266766666666667,89.02596666666666
+LFW,lfw_054,Low contrast,0,whole crop,Input,0.0,23.3816
+LFW,lfw_054,Low contrast,0,whole crop,CLAHE,38.6641,42.560833333333335
+LFW,lfw_054,Low contrast,0,whole crop,Face-aware CLAHE,38.6641,42.560833333333335
+LFW,lfw_054,Uneven,0,whole crop,Input,0.0,57.7513
+LFW,lfw_054,Uneven,0,whole crop,CLAHE,21.16186666666667,41.86396666666667
+LFW,lfw_054,Uneven,0,whole crop,Face-aware CLAHE,21.16186666666667,41.86396666666667
+LFW,lfw_055,Dark,0,whole crop,Input,0.0,45.2713
+LFW,lfw_055,Dark,0,whole crop,CLAHE,36.531,10.1877
+LFW,lfw_055,Dark,0,whole crop,Face-aware CLAHE,36.531,10.1877
+LFW,lfw_055,Bright,0,whole crop,Input,0.0,99.183
+LFW,lfw_055,Bright,0,whole crop,CLAHE,21.382866666666665,115.6008
+LFW,lfw_055,Bright,0,whole crop,Face-aware CLAHE,21.382866666666665,115.6008
+LFW,lfw_055,Low contrast,0,whole crop,Input,0.0,21.0321
+LFW,lfw_055,Low contrast,0,whole crop,CLAHE,68.10646666666666,86.76776666666666
+LFW,lfw_055,Low contrast,0,whole crop,Face-aware CLAHE,68.10646666666666,86.76776666666666
+LFW,lfw_055,Uneven,0,whole crop,Input,0.0,53.7993
+LFW,lfw_055,Uneven,0,whole crop,CLAHE,22.2562,45.73716666666667
+LFW,lfw_055,Uneven,0,whole crop,Face-aware CLAHE,22.2562,45.73716666666667
+LFW,lfw_056,Dark,1,whole crop,Input,0.0,74.3346
+LFW,lfw_056,Dark,1,whole crop,CLAHE,53.863933333333335,20.834066666666665
+LFW,lfw_056,Dark,1,whole crop,Face-aware CLAHE,19.824266666666666,54.52086666666667
+LFW,lfw_056,Bright,0,whole crop,Input,0.0,87.2265
+LFW,lfw_056,Bright,0,whole crop,CLAHE,4.204666666666666,86.56536666666666
+LFW,lfw_056,Bright,0,whole crop,Face-aware CLAHE,4.204666666666666,86.56536666666666
+LFW,lfw_056,Low contrast,1,whole crop,Input,0.0,20.8502
+LFW,lfw_056,Low contrast,1,whole crop,CLAHE,66.89816666666667,56.93183333333333
+LFW,lfw_056,Low contrast,1,whole crop,Face-aware CLAHE,24.6796,23.268933333333333
+LFW,lfw_056,Uneven,0,whole crop,Input,0.0,70.5421
+LFW,lfw_056,Uneven,0,whole crop,CLAHE,34.654066666666665,50.1613
+LFW,lfw_056,Uneven,0,whole crop,Face-aware CLAHE,34.654066666666665,50.1613
+LFW,lfw_057,Dark,1,whole crop,Input,0.0,49.349
+LFW,lfw_057,Dark,1,whole crop,CLAHE,40.88856666666667,10.694833333333333
+LFW,lfw_057,Dark,1,whole crop,Face-aware CLAHE,12.800866666666666,36.57306666666667
+LFW,lfw_057,Bright,1,whole crop,Input,0.0,99.4467
+LFW,lfw_057,Bright,1,whole crop,CLAHE,14.6611,105.3252
+LFW,lfw_057,Bright,1,whole crop,Face-aware CLAHE,5.8802666666666665,102.93956666666666
+LFW,lfw_057,Low contrast,1,whole crop,Input,0.0,19.8594
+LFW,lfw_057,Low contrast,1,whole crop,CLAHE,72.95873333333333,87.48393333333334
+LFW,lfw_057,Low contrast,1,whole crop,Face-aware CLAHE,23.977833333333333,38.7243
+LFW,lfw_057,Uneven,0,whole crop,Input,0.0,59.49
+LFW,lfw_057,Uneven,0,whole crop,CLAHE,23.259833333333333,47.240766666666666
+LFW,lfw_057,Uneven,0,whole crop,Face-aware CLAHE,23.259833333333333,47.240766666666666
+LFW,lfw_058,Dark,1,whole crop,Input,0.0,57.4196
+LFW,lfw_058,Dark,1,whole crop,CLAHE,43.03263333333334,15.6507
+LFW,lfw_058,Dark,1,whole crop,Face-aware CLAHE,12.567533333333333,44.865
+LFW,lfw_058,Bright,1,whole crop,Input,0.0,98.7671
+LFW,lfw_058,Bright,1,whole crop,CLAHE,10.602366666666667,96.70613333333333
+LFW,lfw_058,Bright,1,whole crop,Face-aware CLAHE,4.030033333333333,98.0178
+LFW,lfw_058,Low contrast,1,whole crop,Input,0.0,14.4004
+LFW,lfw_058,Low contrast,1,whole crop,CLAHE,68.78256666666667,74.95896666666667
+LFW,lfw_058,Low contrast,1,whole crop,Face-aware CLAHE,21.548733333333335,29.415866666666666
+LFW,lfw_058,Uneven,1,whole crop,Input,0.0,66.2899
+LFW,lfw_058,Uneven,1,whole crop,CLAHE,27.882833333333334,55.73733333333333
+LFW,lfw_058,Uneven,1,whole crop,Face-aware CLAHE,6.1098333333333334,61.67093333333333
+LFW,lfw_059,Dark,1,whole crop,Input,0.0,47.8918
+LFW,lfw_059,Dark,1,whole crop,CLAHE,36.30303333333333,13.6269
+LFW,lfw_059,Dark,1,whole crop,Face-aware CLAHE,5.3027,42.5891
+LFW,lfw_059,Bright,1,whole crop,Input,0.0,97.2475
+LFW,lfw_059,Bright,1,whole crop,CLAHE,16.9463,104.88073333333334
+LFW,lfw_059,Bright,1,whole crop,Face-aware CLAHE,3.8005666666666666,99.06093333333334
+LFW,lfw_059,Low contrast,1,whole crop,Input,0.0,25.1618
+LFW,lfw_059,Low contrast,1,whole crop,CLAHE,56.9986,72.9522
+LFW,lfw_059,Low contrast,1,whole crop,Face-aware CLAHE,9.971666666666666,31.621733333333335
+LFW,lfw_059,Uneven,1,whole crop,Input,0.0,57.5825
+LFW,lfw_059,Uneven,1,whole crop,CLAHE,19.6172,43.50816666666667
+LFW,lfw_059,Uneven,1,whole crop,Face-aware CLAHE,2.085,55.73243333333333
+LFW,lfw_060,Dark,0,whole crop,Input,0.0,72.3807
+LFW,lfw_060,Dark,0,whole crop,CLAHE,51.9553,21.007466666666666
+LFW,lfw_060,Dark,0,whole crop,Face-aware CLAHE,51.9553,21.007466666666666
+LFW,lfw_060,Bright,0,whole crop,Input,0.0,92.3858
+LFW,lfw_060,Bright,0,whole crop,CLAHE,6.4549666666666665,88.7683
+LFW,lfw_060,Bright,0,whole crop,Face-aware CLAHE,6.4549666666666665,88.7683
+LFW,lfw_060,Low contrast,0,whole crop,Input,0.0,13.5619
+LFW,lfw_060,Low contrast,0,whole crop,CLAHE,77.37863333333334,69.6222
+LFW,lfw_060,Low contrast,0,whole crop,Face-aware CLAHE,77.37863333333334,69.6222
+LFW,lfw_060,Uneven,0,whole crop,Input,0.0,71.4552
+LFW,lfw_060,Uneven,0,whole crop,CLAHE,33.03403333333333,56.79443333333333
+LFW,lfw_060,Uneven,0,whole crop,Face-aware CLAHE,33.03403333333333,56.79443333333333
+LFW,lfw_061,Dark,1,whole crop,Input,0.0,69.2032
+LFW,lfw_061,Dark,1,whole crop,CLAHE,45.485866666666666,24.214533333333332
+LFW,lfw_061,Dark,1,whole crop,Face-aware CLAHE,10.1255,59.08316666666666
+LFW,lfw_061,Bright,1,whole crop,Input,0.0,92.8642
+LFW,lfw_061,Bright,1,whole crop,CLAHE,7.207133333333333,87.0332
+LFW,lfw_061,Bright,1,whole crop,Face-aware CLAHE,1.6694333333333333,91.50043333333333
+LFW,lfw_061,Low contrast,1,whole crop,Input,0.0,16.1138
+LFW,lfw_061,Low contrast,1,whole crop,CLAHE,55.803866666666664,50.150733333333335
+LFW,lfw_061,Low contrast,1,whole crop,Face-aware CLAHE,12.0062,13.9882
+LFW,lfw_061,Uneven,0,whole crop,Input,0.0,72.1997
+LFW,lfw_061,Uneven,0,whole crop,CLAHE,31.32743333333333,55.8906
+LFW,lfw_061,Uneven,0,whole crop,Face-aware CLAHE,31.32743333333333,55.8906
+LFW,lfw_062,Dark,1,whole crop,Input,0.0,65.1861
+LFW,lfw_062,Dark,1,whole crop,CLAHE,44.80863333333333,20.839066666666668
+LFW,lfw_062,Dark,1,whole crop,Face-aware CLAHE,13.822566666666667,51.367333333333335
+LFW,lfw_062,Bright,1,whole crop,Input,0.0,88.5818
+LFW,lfw_062,Bright,1,whole crop,CLAHE,9.102433333333334,91.15263333333333
+LFW,lfw_062,Bright,1,whole crop,Face-aware CLAHE,4.3574,90.63826666666667
+LFW,lfw_062,Low contrast,1,whole crop,Input,0.0,24.8101
+LFW,lfw_062,Low contrast,1,whole crop,CLAHE,53.103233333333336,51.730666666666664
+LFW,lfw_062,Low contrast,1,whole crop,Face-aware CLAHE,16.928133333333335,24.630566666666667
+LFW,lfw_062,Uneven,1,whole crop,Input,0.0,59.4182
+LFW,lfw_062,Uneven,1,whole crop,CLAHE,27.256333333333334,46.18306666666667
+LFW,lfw_062,Uneven,1,whole crop,Face-aware CLAHE,8.128633333333333,53.856366666666666
+LFW,lfw_063,Dark,1,whole crop,Input,0.0,75.35
+LFW,lfw_063,Dark,1,whole crop,CLAHE,45.7993,29.7979
+LFW,lfw_063,Dark,1,whole crop,Face-aware CLAHE,19.4817,55.88676666666667
+LFW,lfw_063,Bright,0,whole crop,Input,0.0,82.9335
+LFW,lfw_063,Bright,0,whole crop,CLAHE,5.761833333333334,80.543
+LFW,lfw_063,Bright,0,whole crop,Face-aware CLAHE,5.761833333333334,80.543
+LFW,lfw_063,Low contrast,1,whole crop,Input,0.0,21.0022
+LFW,lfw_063,Low contrast,1,whole crop,CLAHE,48.75513333333333,39.678266666666666
+LFW,lfw_063,Low contrast,1,whole crop,Face-aware CLAHE,20.6149,21.7611
+LFW,lfw_063,Uneven,1,whole crop,Input,0.0,72.5799
+LFW,lfw_063,Uneven,1,whole crop,CLAHE,30.617533333333334,49.48116666666667
+LFW,lfw_063,Uneven,1,whole crop,Face-aware CLAHE,13.919533333333334,59.775166666666664
+LFW,lfw_064,Dark,1,whole crop,Input,0.0,40.9612
+LFW,lfw_064,Dark,1,whole crop,CLAHE,31.422433333333334,11.604633333333334
+LFW,lfw_064,Dark,1,whole crop,Face-aware CLAHE,10.289133333333334,30.7088
+LFW,lfw_064,Bright,1,whole crop,Input,0.0,99.6005
+LFW,lfw_064,Bright,1,whole crop,CLAHE,21.596733333333333,110.75776666666667
+LFW,lfw_064,Bright,1,whole crop,Face-aware CLAHE,10.763266666666667,107.2399
+LFW,lfw_064,Low contrast,1,whole crop,Input,0.0,25.0956
+LFW,lfw_064,Low contrast,1,whole crop,CLAHE,48.1667,70.26836666666667
+LFW,lfw_064,Low contrast,1,whole crop,Face-aware CLAHE,18.395866666666667,41.66353333333333
+LFW,lfw_064,Uneven,0,whole crop,Input,0.0,51.5575
+LFW,lfw_064,Uneven,0,whole crop,CLAHE,19.947033333333334,43.8048
+LFW,lfw_064,Uneven,0,whole crop,Face-aware CLAHE,19.947033333333334,43.8048
+LFW,lfw_065,Dark,1,whole crop,Input,0.0,64.9227
+LFW,lfw_065,Dark,1,whole crop,CLAHE,46.2964,18.880766666666666
+LFW,lfw_065,Dark,1,whole crop,Face-aware CLAHE,16.2853,48.6472
+LFW,lfw_065,Bright,1,whole crop,Input,0.0,95.3566
+LFW,lfw_065,Bright,1,whole crop,CLAHE,7.9692,94.0876
+LFW,lfw_065,Bright,1,whole crop,Face-aware CLAHE,3.737633333333333,95.7991
+LFW,lfw_065,Low contrast,1,whole crop,Input,0.0,17.0443
+LFW,lfw_065,Low contrast,1,whole crop,CLAHE,65.50916666666667,64.21326666666667
+LFW,lfw_065,Low contrast,1,whole crop,Face-aware CLAHE,24.123,27.703766666666667
+LFW,lfw_065,Uneven,0,whole crop,Input,0.0,67.5188
+LFW,lfw_065,Uneven,0,whole crop,CLAHE,29.130566666666667,53.587833333333336
+LFW,lfw_065,Uneven,0,whole crop,Face-aware CLAHE,29.130566666666667,53.587833333333336
+LFW,lfw_066,Dark,1,whole crop,Input,0.0,71.5859
+LFW,lfw_066,Dark,1,whole crop,CLAHE,45.84673333333333,25.938766666666666
+LFW,lfw_066,Dark,1,whole crop,Face-aware CLAHE,14.6977,56.92126666666667
+LFW,lfw_066,Bright,1,whole crop,Input,0.0,87.538
+LFW,lfw_066,Bright,1,whole crop,CLAHE,6.432,84.55293333333333
+LFW,lfw_066,Bright,1,whole crop,Face-aware CLAHE,3.0820666666666665,86.75426666666667
+LFW,lfw_066,Low contrast,1,whole crop,Input,0.0,20.4397
+LFW,lfw_066,Low contrast,1,whole crop,CLAHE,53.418033333333334,44.32606666666667
+LFW,lfw_066,Low contrast,1,whole crop,Face-aware CLAHE,18.094933333333334,21.8177
+LFW,lfw_066,Uneven,1,whole crop,Input,0.0,68.6408
+LFW,lfw_066,Uneven,1,whole crop,CLAHE,26.143766666666668,50.877833333333335
+LFW,lfw_066,Uneven,1,whole crop,Face-aware CLAHE,9.0415,61.62396666666667
+LFW,lfw_067,Dark,1,whole crop,Input,0.0,55.6142
+LFW,lfw_067,Dark,1,whole crop,CLAHE,34.4026,22.721733333333333
+LFW,lfw_067,Dark,1,whole crop,Face-aware CLAHE,8.404333333333334,47.2288
+LFW,lfw_067,Bright,1,whole crop,Input,0.0,90.3617
+LFW,lfw_067,Bright,1,whole crop,CLAHE,16.683,99.89423333333333
+LFW,lfw_067,Bright,1,whole crop,Face-aware CLAHE,5.540766666666666,94.00966666666666
+LFW,lfw_067,Low contrast,1,whole crop,Input,0.0,25.4754
+LFW,lfw_067,Low contrast,1,whole crop,CLAHE,48.6898,58.3512
+LFW,lfw_067,Low contrast,1,whole crop,Face-aware CLAHE,13.317933333333333,34.20953333333333
+LFW,lfw_067,Uneven,1,whole crop,Input,0.0,59.3706
+LFW,lfw_067,Uneven,1,whole crop,CLAHE,16.5541,48.017833333333336
+LFW,lfw_067,Uneven,1,whole crop,Face-aware CLAHE,4.944066666666667,56.4076
+LFW,lfw_068,Dark,1,whole crop,Input,0.0,40.4456
+LFW,lfw_068,Dark,1,whole crop,CLAHE,33.7644,9.0186
+LFW,lfw_068,Dark,1,whole crop,Face-aware CLAHE,11.137333333333334,29.481866666666665
+LFW,lfw_068,Bright,1,whole crop,Input,0.0,99.5236
+LFW,lfw_068,Bright,1,whole crop,CLAHE,17.185433333333332,105.95983333333334
+LFW,lfw_068,Bright,1,whole crop,Face-aware CLAHE,8.125233333333334,104.1367
+LFW,lfw_068,Low contrast,1,whole crop,Input,0.0,25.4108
+LFW,lfw_068,Low contrast,1,whole crop,CLAHE,58.6243,81.95043333333334
+LFW,lfw_068,Low contrast,1,whole crop,Face-aware CLAHE,21.198066666666666,45.065333333333335
+LFW,lfw_068,Uneven,0,whole crop,Input,0.0,54.8708
+LFW,lfw_068,Uneven,0,whole crop,CLAHE,17.570266666666665,47.45993333333333
+LFW,lfw_068,Uneven,0,whole crop,Face-aware CLAHE,17.570266666666665,47.45993333333333
+LFW,lfw_069,Dark,1,whole crop,Input,0.0,75.4997
+LFW,lfw_069,Dark,1,whole crop,CLAHE,39.0691,36.593
+LFW,lfw_069,Dark,1,whole crop,Face-aware CLAHE,9.8904,65.67016666666666
+LFW,lfw_069,Bright,1,whole crop,Input,0.0,77.352
+LFW,lfw_069,Bright,1,whole crop,CLAHE,6.2429,76.54196666666667
+LFW,lfw_069,Bright,1,whole crop,Face-aware CLAHE,2.6336333333333335,77.85076666666667
+LFW,lfw_069,Low contrast,1,whole crop,Input,0.0,27.5823
+LFW,lfw_069,Low contrast,1,whole crop,CLAHE,35.46543333333333,25.26406666666667
+LFW,lfw_069,Low contrast,1,whole crop,Face-aware CLAHE,10.066866666666666,22.337966666666667
+LFW,lfw_069,Uneven,0,whole crop,Input,0.0,67.0104
+LFW,lfw_069,Uneven,0,whole crop,CLAHE,27.2912,46.824333333333335
+LFW,lfw_069,Uneven,0,whole crop,Face-aware CLAHE,27.2912,46.824333333333335
+LFW,lfw_070,Dark,1,whole crop,Input,0.0,67.477
+LFW,lfw_070,Dark,1,whole crop,CLAHE,37.3636,30.7366
+LFW,lfw_070,Dark,1,whole crop,Face-aware CLAHE,13.178933333333333,54.36266666666667
+LFW,lfw_070,Bright,1,whole crop,Input,0.0,89.86
+LFW,lfw_070,Bright,1,whole crop,CLAHE,10.509866666666667,93.04473333333334
+LFW,lfw_070,Bright,1,whole crop,Face-aware CLAHE,3.3305,91.28376666666666
+LFW,lfw_070,Low contrast,1,whole crop,Input,0.0,17.8372
+LFW,lfw_070,Low contrast,1,whole crop,CLAHE,49.07123333333333,46.75443333333333
+LFW,lfw_070,Low contrast,1,whole crop,Face-aware CLAHE,16.916566666666668,21.1947
+LFW,lfw_070,Uneven,0,whole crop,Input,0.0,69.8286
+LFW,lfw_070,Uneven,0,whole crop,CLAHE,23.132433333333335,52.514433333333336
+LFW,lfw_070,Uneven,0,whole crop,Face-aware CLAHE,23.132433333333335,52.514433333333336
+LFW,lfw_071,Dark,1,whole crop,Input,0.0,59.2181
+LFW,lfw_071,Dark,1,whole crop,CLAHE,40.7797,19.491866666666667
+LFW,lfw_071,Dark,1,whole crop,Face-aware CLAHE,14.532366666666666,44.74986666666667
+LFW,lfw_071,Bright,1,whole crop,Input,0.0,91.527
+LFW,lfw_071,Bright,1,whole crop,CLAHE,9.535566666666666,90.5563
+LFW,lfw_071,Bright,1,whole crop,Face-aware CLAHE,3.8120666666666665,92.09846666666667
+LFW,lfw_071,Low contrast,1,whole crop,Input,0.0,23.2369
+LFW,lfw_071,Low contrast,1,whole crop,CLAHE,48.69813333333333,52.6823
+LFW,lfw_071,Low contrast,1,whole crop,Face-aware CLAHE,19.394266666666667,29.586833333333335
+LFW,lfw_071,Uneven,1,whole crop,Input,0.0,61.2783
+LFW,lfw_071,Uneven,1,whole crop,CLAHE,24.033333333333335,44.02503333333333
+LFW,lfw_071,Uneven,1,whole crop,Face-aware CLAHE,6.439966666666667,56.134933333333336
+LFW,lfw_072,Dark,1,whole crop,Input,0.0,69.7222
+LFW,lfw_072,Dark,1,whole crop,CLAHE,56.293,14.274666666666667
+LFW,lfw_072,Dark,1,whole crop,Face-aware CLAHE,12.637,57.086666666666666
+LFW,lfw_072,Bright,1,whole crop,Input,0.0,94.9223
+LFW,lfw_072,Bright,1,whole crop,CLAHE,6.9665333333333335,92.5547
+LFW,lfw_072,Bright,1,whole crop,Face-aware CLAHE,2.44,94.3683
+LFW,lfw_072,Low contrast,1,whole crop,Input,0.0,14.1098
+LFW,lfw_072,Low contrast,1,whole crop,CLAHE,88.1936,82.43946666666666
+LFW,lfw_072,Low contrast,1,whole crop,Face-aware CLAHE,20.5835,20.172166666666666
+LFW,lfw_072,Uneven,0,whole crop,Input,0.0,70.0282
+LFW,lfw_072,Uneven,0,whole crop,CLAHE,31.2541,53.478633333333335
+LFW,lfw_072,Uneven,0,whole crop,Face-aware CLAHE,31.2541,53.478633333333335
+LFW,lfw_073,Dark,1,whole crop,Input,0.0,71.4852
+LFW,lfw_073,Dark,1,whole crop,CLAHE,43.3356,28.825666666666667
+LFW,lfw_073,Dark,1,whole crop,Face-aware CLAHE,13.485033333333334,58.0429
+LFW,lfw_073,Bright,1,whole crop,Input,0.0,86.2575
+LFW,lfw_073,Bright,1,whole crop,CLAHE,6.7145,83.26646666666667
+LFW,lfw_073,Bright,1,whole crop,Face-aware CLAHE,2.9952,85.03323333333333
+LFW,lfw_073,Low contrast,1,whole crop,Input,0.0,20.2424
+LFW,lfw_073,Low contrast,1,whole crop,CLAHE,48.838966666666664,41.42803333333333
+LFW,lfw_073,Low contrast,1,whole crop,Face-aware CLAHE,16.7028,23.403
+LFW,lfw_073,Uneven,1,whole crop,Input,0.0,68.3905
+LFW,lfw_073,Uneven,1,whole crop,CLAHE,20.6277,51.8368
+LFW,lfw_073,Uneven,1,whole crop,Face-aware CLAHE,6.787833333333333,62.6332
+LFW,lfw_074,Dark,1,whole crop,Input,0.0,73.3916
+LFW,lfw_074,Dark,1,whole crop,CLAHE,45.57313333333333,29.407333333333334
+LFW,lfw_074,Dark,1,whole crop,Face-aware CLAHE,15.1615,58.5435
+LFW,lfw_074,Bright,0,whole crop,Input,0.0,70.6914
+LFW,lfw_074,Bright,0,whole crop,CLAHE,10.610933333333334,79.57113333333334
+LFW,lfw_074,Bright,0,whole crop,Face-aware CLAHE,10.610933333333334,79.57113333333334
+LFW,lfw_074,Low contrast,1,whole crop,Input,0.0,37.4978
+LFW,lfw_074,Low contrast,1,whole crop,CLAHE,43.36163333333333,36.30976666666667
+LFW,lfw_074,Low contrast,1,whole crop,Face-aware CLAHE,15.803266666666667,34.79933333333334
+LFW,lfw_074,Uneven,0,whole crop,Input,0.0,60.1529
+LFW,lfw_074,Uneven,0,whole crop,CLAHE,21.229933333333335,42.85576666666667
+LFW,lfw_074,Uneven,0,whole crop,Face-aware CLAHE,21.229933333333335,42.85576666666667
+LFW,lfw_075,Dark,0,whole crop,Input,0.0,48.2389
+LFW,lfw_075,Dark,0,whole crop,CLAHE,36.589666666666666,13.2207
+LFW,lfw_075,Dark,0,whole crop,Face-aware CLAHE,36.589666666666666,13.2207
+LFW,lfw_075,Bright,1,whole crop,Input,0.0,96.2971
+LFW,lfw_075,Bright,1,whole crop,CLAHE,17.9806,105.4681
+LFW,lfw_075,Bright,1,whole crop,Face-aware CLAHE,12.2385,104.64246666666666
+LFW,lfw_075,Low contrast,0,whole crop,Input,0.0,25.2237
+LFW,lfw_075,Low contrast,0,whole crop,CLAHE,56.69153333333333,72.1743
+LFW,lfw_075,Low contrast,0,whole crop,Face-aware CLAHE,56.69153333333333,72.1743
+LFW,lfw_075,Uneven,0,whole crop,Input,0.0,57.5542
+LFW,lfw_075,Uneven,0,whole crop,CLAHE,17.296733333333332,44.607
+LFW,lfw_075,Uneven,0,whole crop,Face-aware CLAHE,17.296733333333332,44.607
+LFW,lfw_076,Dark,0,whole crop,Input,0.0,70.0632
+LFW,lfw_076,Dark,0,whole crop,CLAHE,50.6237,20.1453
+LFW,lfw_076,Dark,0,whole crop,Face-aware CLAHE,50.6237,20.1453
+LFW,lfw_076,Bright,0,whole crop,Input,0.0,92.9073
+LFW,lfw_076,Bright,0,whole crop,CLAHE,7.457533333333333,90.75976666666666
+LFW,lfw_076,Bright,0,whole crop,Face-aware CLAHE,7.457533333333333,90.75976666666666
+LFW,lfw_076,Low contrast,0,whole crop,Input,0.0,13.9106
+LFW,lfw_076,Low contrast,0,whole crop,CLAHE,73.5945,67.62476666666667
+LFW,lfw_076,Low contrast,0,whole crop,Face-aware CLAHE,73.5945,67.62476666666667
+LFW,lfw_076,Uneven,0,whole crop,Input,0.0,69.8373
+LFW,lfw_076,Uneven,0,whole crop,CLAHE,27.626566666666665,52.303066666666666
+LFW,lfw_076,Uneven,0,whole crop,Face-aware CLAHE,27.626566666666665,52.303066666666666
+LFW,lfw_077,Dark,1,whole crop,Input,0.0,76.6242
+LFW,lfw_077,Dark,1,whole crop,CLAHE,45.4745,31.268366666666665
+LFW,lfw_077,Dark,1,whole crop,Face-aware CLAHE,12.1232,64.5236
+LFW,lfw_077,Bright,1,whole crop,Input,0.0,80.6933
+LFW,lfw_077,Bright,1,whole crop,CLAHE,5.8687,77.319
+LFW,lfw_077,Bright,1,whole crop,Face-aware CLAHE,1.6783333333333332,79.87183333333333
+LFW,lfw_077,Low contrast,1,whole crop,Input,0.0,23.0766
+LFW,lfw_077,Low contrast,1,whole crop,CLAHE,53.751666666666665,41.824666666666666
+LFW,lfw_077,Low contrast,1,whole crop,Face-aware CLAHE,14.3096,21.740733333333335
+LFW,lfw_077,Uneven,0,whole crop,Input,0.0,71.0677
+LFW,lfw_077,Uneven,0,whole crop,CLAHE,34.440666666666665,50.76136666666667
+LFW,lfw_077,Uneven,0,whole crop,Face-aware CLAHE,34.440666666666665,50.76136666666667
+LFW,lfw_078,Dark,1,whole crop,Input,0.0,57.5815
+LFW,lfw_078,Dark,1,whole crop,CLAHE,42.8639,15.485133333333334
+LFW,lfw_078,Dark,1,whole crop,Face-aware CLAHE,13.987033333333333,43.67926666666666
+LFW,lfw_078,Bright,1,whole crop,Input,0.0,98.4133
+LFW,lfw_078,Bright,1,whole crop,CLAHE,11.160033333333333,100.1904
+LFW,lfw_078,Bright,1,whole crop,Face-aware CLAHE,5.453033333333333,99.69046666666667
+LFW,lfw_078,Low contrast,1,whole crop,Input,0.0,16.6175
+LFW,lfw_078,Low contrast,1,whole crop,CLAHE,65.29986666666667,71.33783333333334
+LFW,lfw_078,Low contrast,1,whole crop,Face-aware CLAHE,20.899333333333335,28.427366666666668
+LFW,lfw_078,Uneven,0,whole crop,Input,0.0,67.8118
+LFW,lfw_078,Uneven,0,whole crop,CLAHE,27.8207,58.622233333333334
+LFW,lfw_078,Uneven,0,whole crop,Face-aware CLAHE,27.8207,58.622233333333334
+LFW,lfw_079,Dark,1,whole crop,Input,0.0,63.1548
+LFW,lfw_079,Dark,1,whole crop,CLAHE,42.2016,21.729333333333333
+LFW,lfw_079,Dark,1,whole crop,Face-aware CLAHE,10.6197,52.569766666666666
+LFW,lfw_079,Bright,1,whole crop,Input,0.0,94.4735
+LFW,lfw_079,Bright,1,whole crop,CLAHE,10.104133333333333,92.2407
+LFW,lfw_079,Bright,1,whole crop,Face-aware CLAHE,3.0784333333333334,94.57846666666667
+LFW,lfw_079,Low contrast,1,whole crop,Input,0.0,19.7442
+LFW,lfw_079,Low contrast,1,whole crop,CLAHE,54.44923333333333,55.411033333333336
+LFW,lfw_079,Low contrast,1,whole crop,Face-aware CLAHE,15.034,22.468733333333333
+LFW,lfw_079,Uneven,0,whole crop,Input,0.0,61.5492
+LFW,lfw_079,Uneven,0,whole crop,CLAHE,27.532566666666668,45.14496666666667
+LFW,lfw_079,Uneven,0,whole crop,Face-aware CLAHE,27.532566666666668,45.14496666666667
+LFW,lfw_080,Dark,1,whole crop,Input,0.0,66.9165
+LFW,lfw_080,Dark,1,whole crop,CLAHE,40.022733333333335,27.668033333333334
+LFW,lfw_080,Dark,1,whole crop,Face-aware CLAHE,9.535366666666667,57.41093333333333
+LFW,lfw_080,Bright,1,whole crop,Input,0.0,83.1167
+LFW,lfw_080,Bright,1,whole crop,CLAHE,9.311533333333333,82.20496666666666
+LFW,lfw_080,Bright,1,whole crop,Face-aware CLAHE,3.1894,83.1195
+LFW,lfw_080,Low contrast,1,whole crop,Input,0.0,26.4603
+LFW,lfw_080,Low contrast,1,whole crop,CLAHE,41.519133333333336,37.820033333333335
+LFW,lfw_080,Low contrast,1,whole crop,Face-aware CLAHE,11.913366666666667,29.330933333333334
+LFW,lfw_080,Uneven,1,whole crop,Input,0.0,62.3546
+LFW,lfw_080,Uneven,1,whole crop,CLAHE,20.507766666666665,46.731366666666666
+LFW,lfw_080,Uneven,1,whole crop,Face-aware CLAHE,4.925833333333333,58.466366666666666
+LFW,lfw_081,Dark,1,whole crop,Input,0.0,54.8185
+LFW,lfw_081,Dark,1,whole crop,CLAHE,40.17093333333333,16.161566666666666
+LFW,lfw_081,Dark,1,whole crop,Face-aware CLAHE,10.235966666666666,44.628
+LFW,lfw_081,Bright,1,whole crop,Input,0.0,97.2496
+LFW,lfw_081,Bright,1,whole crop,CLAHE,12.425166666666666,98.65916666666666
+LFW,lfw_081,Bright,1,whole crop,Face-aware CLAHE,6.365566666666667,99.12056666666666
+LFW,lfw_081,Low contrast,1,whole crop,Input,0.0,21.6295
+LFW,lfw_081,Low contrast,1,whole crop,CLAHE,57.6249,66.2332
+LFW,lfw_081,Low contrast,1,whole crop,Face-aware CLAHE,16.108166666666666,28.699466666666666
+LFW,lfw_081,Uneven,0,whole crop,Input,0.0,59.0666
+LFW,lfw_081,Uneven,0,whole crop,CLAHE,24.766066666666667,49.28946666666667
+LFW,lfw_081,Uneven,0,whole crop,Face-aware CLAHE,24.766066666666667,49.28946666666667
+LFW,lfw_082,Dark,1,whole crop,Input,0.0,52.0572
+LFW,lfw_082,Dark,1,whole crop,CLAHE,34.704366666666665,18.01856666666667
+LFW,lfw_082,Dark,1,whole crop,Face-aware CLAHE,10.676433333333334,41.395966666666666
+LFW,lfw_082,Bright,1,whole crop,Input,0.0,97.317
+LFW,lfw_082,Bright,1,whole crop,CLAHE,15.852466666666666,99.31006666666667
+LFW,lfw_082,Bright,1,whole crop,Face-aware CLAHE,8.0656,100.59013333333333
+LFW,lfw_082,Low contrast,1,whole crop,Input,0.0,20.351
+LFW,lfw_082,Low contrast,1,whole crop,CLAHE,52.55733333333333,63.7668
+LFW,lfw_082,Low contrast,1,whole crop,Face-aware CLAHE,19.402566666666665,34.9025
+LFW,lfw_082,Uneven,0,whole crop,Input,0.0,61.2196
+LFW,lfw_082,Uneven,0,whole crop,CLAHE,26.8362,52.769333333333336
+LFW,lfw_082,Uneven,0,whole crop,Face-aware CLAHE,26.8362,52.769333333333336
+LFW,lfw_083,Dark,0,whole crop,Input,0.0,45.3449
+LFW,lfw_083,Dark,0,whole crop,CLAHE,35.40643333333333,11.321733333333333
+LFW,lfw_083,Dark,0,whole crop,Face-aware CLAHE,35.40643333333333,11.321733333333333
+LFW,lfw_083,Bright,0,whole crop,Input,0.0,98.3327
+LFW,lfw_083,Bright,0,whole crop,CLAHE,17.512266666666665,102.91023333333334
+LFW,lfw_083,Bright,0,whole crop,Face-aware CLAHE,17.512266666666665,102.91023333333334
+LFW,lfw_083,Low contrast,0,whole crop,Input,0.0,22.6041
+LFW,lfw_083,Low contrast,0,whole crop,CLAHE,61.476533333333336,80.04843333333334
+LFW,lfw_083,Low contrast,0,whole crop,Face-aware CLAHE,61.476533333333336,80.04843333333334
+LFW,lfw_083,Uneven,0,whole crop,Input,0.0,55.181
+LFW,lfw_083,Uneven,0,whole crop,CLAHE,22.6211,48.05656666666667
+LFW,lfw_083,Uneven,0,whole crop,Face-aware CLAHE,22.6211,48.05656666666667
+LFW,lfw_084,Dark,1,whole crop,Input,0.0,43.6134
+LFW,lfw_084,Dark,1,whole crop,CLAHE,32.55826666666667,13.884533333333334
+LFW,lfw_084,Dark,1,whole crop,Face-aware CLAHE,6.4299333333333335,37.2244
+LFW,lfw_084,Bright,1,whole crop,Input,0.0,98.0496
+LFW,lfw_084,Bright,1,whole crop,CLAHE,18.4416,108.25266666666667
+LFW,lfw_084,Bright,1,whole crop,Face-aware CLAHE,6.5207,102.75203333333333
+LFW,lfw_084,Low contrast,1,whole crop,Input,0.0,27.2966
+LFW,lfw_084,Low contrast,1,whole crop,CLAHE,47.97143333333333,67.7829
+LFW,lfw_084,Low contrast,1,whole crop,Face-aware CLAHE,11.369466666666666,34.757133333333336
+LFW,lfw_084,Uneven,1,whole crop,Input,0.0,48.0553
+LFW,lfw_084,Uneven,1,whole crop,CLAHE,17.520966666666666,37.04986666666667
+LFW,lfw_084,Uneven,1,whole crop,Face-aware CLAHE,2.5125,46.00973333333334
+LFW,lfw_085,Dark,1,whole crop,Input,0.0,52.3317
+LFW,lfw_085,Dark,1,whole crop,CLAHE,40.65036666666666,13.4156
+LFW,lfw_085,Dark,1,whole crop,Face-aware CLAHE,10.329833333333333,42.016933333333334
+LFW,lfw_085,Bright,1,whole crop,Input,0.0,99.5548
+LFW,lfw_085,Bright,1,whole crop,CLAHE,16.093566666666668,103.5991
+LFW,lfw_085,Bright,1,whole crop,Face-aware CLAHE,5.598133333333333,102.43093333333333
+LFW,lfw_085,Low contrast,1,whole crop,Input,0.0,15.7719
+LFW,lfw_085,Low contrast,1,whole crop,CLAHE,69.71196666666667,81.17513333333333
+LFW,lfw_085,Low contrast,1,whole crop,Face-aware CLAHE,19.748933333333333,32.268566666666665
+LFW,lfw_085,Uneven,1,whole crop,Input,0.0,66.2812
+LFW,lfw_085,Uneven,1,whole crop,CLAHE,27.636733333333332,58.797066666666666
+LFW,lfw_085,Uneven,1,whole crop,Face-aware CLAHE,7.2664,61.5266
+LFW,lfw_086,Dark,1,whole crop,Input,0.0,66.115
+LFW,lfw_086,Dark,1,whole crop,CLAHE,49.9791,17.071633333333335
+LFW,lfw_086,Dark,1,whole crop,Face-aware CLAHE,12.3262,53.7942
+LFW,lfw_086,Bright,1,whole crop,Input,0.0,94.1114
+LFW,lfw_086,Bright,1,whole crop,CLAHE,7.1992666666666665,89.59353333333334
+LFW,lfw_086,Bright,1,whole crop,Face-aware CLAHE,2.2091,92.95816666666667
+LFW,lfw_086,Low contrast,1,whole crop,Input,0.0,16.4542
+LFW,lfw_086,Low contrast,1,whole crop,CLAHE,72.1036,69.97126666666666
+LFW,lfw_086,Low contrast,1,whole crop,Face-aware CLAHE,17.375633333333333,21.688233333333333
+LFW,lfw_086,Uneven,0,whole crop,Input,0.0,66.949
+LFW,lfw_086,Uneven,0,whole crop,CLAHE,30.7046,54.41753333333333
+LFW,lfw_086,Uneven,0,whole crop,Face-aware CLAHE,30.7046,54.41753333333333
+LFW,lfw_087,Dark,1,whole crop,Input,0.0,49.614
+LFW,lfw_087,Dark,1,whole crop,CLAHE,35.27203333333333,16.6505
+LFW,lfw_087,Dark,1,whole crop,Face-aware CLAHE,11.867633333333334,37.978566666666666
+LFW,lfw_087,Bright,1,whole crop,Input,0.0,94.2249
+LFW,lfw_087,Bright,1,whole crop,CLAHE,14.010833333333334,96.9674
+LFW,lfw_087,Bright,1,whole crop,Face-aware CLAHE,6.272733333333333,96.33136666666667
+LFW,lfw_087,Low contrast,1,whole crop,Input,0.0,27.6294
+LFW,lfw_087,Low contrast,1,whole crop,CLAHE,47.89686666666667,61.9004
+LFW,lfw_087,Low contrast,1,whole crop,Face-aware CLAHE,18.485633333333332,38.07983333333333
+LFW,lfw_087,Uneven,1,whole crop,Input,0.0,50.7691
+LFW,lfw_087,Uneven,1,whole crop,CLAHE,16.802433333333333,37.602133333333335
+LFW,lfw_087,Uneven,1,whole crop,Face-aware CLAHE,5.680366666666667,46.10346666666667
+LFW,lfw_088,Dark,1,whole crop,Input,0.0,58.4454
+LFW,lfw_088,Dark,1,whole crop,CLAHE,41.45216666666666,18.788633333333333
+LFW,lfw_088,Dark,1,whole crop,Face-aware CLAHE,11.1353,47.3211
+LFW,lfw_088,Bright,1,whole crop,Input,0.0,88.0607
+LFW,lfw_088,Bright,1,whole crop,CLAHE,9.1923,84.52313333333333
+LFW,lfw_088,Bright,1,whole crop,Face-aware CLAHE,2.1489,87.12346666666667
+LFW,lfw_088,Low contrast,1,whole crop,Input,0.0,26.2066
+LFW,lfw_088,Low contrast,1,whole crop,CLAHE,49.12036666666667,55.2311
+LFW,lfw_088,Low contrast,1,whole crop,Face-aware CLAHE,12.240866666666667,27.152533333333334
+LFW,lfw_088,Uneven,1,whole crop,Input,0.0,64.2021
+LFW,lfw_088,Uneven,1,whole crop,CLAHE,22.899166666666666,46.85013333333333
+LFW,lfw_088,Uneven,1,whole crop,Face-aware CLAHE,3.9225666666666665,60.507333333333335
+LFW,lfw_089,Dark,0,whole crop,Input,0.0,59.0756
+LFW,lfw_089,Dark,0,whole crop,CLAHE,43.00256666666667,16.9311
+LFW,lfw_089,Dark,0,whole crop,Face-aware CLAHE,43.00256666666667,16.9311
+LFW,lfw_089,Bright,0,whole crop,Input,0.0,98.3005
+LFW,lfw_089,Bright,0,whole crop,CLAHE,11.432066666666667,96.9089
+LFW,lfw_089,Bright,0,whole crop,Face-aware CLAHE,11.432066666666667,96.9089
+LFW,lfw_089,Low contrast,0,whole crop,Input,0.0,16.0996
+LFW,lfw_089,Low contrast,0,whole crop,CLAHE,63.13766666666667,67.41853333333333
+LFW,lfw_089,Low contrast,0,whole crop,Face-aware CLAHE,63.13766666666667,67.41853333333333
+LFW,lfw_089,Uneven,0,whole crop,Input,0.0,70.7607
+LFW,lfw_089,Uneven,0,whole crop,CLAHE,31.155533333333334,59.41116666666667
+LFW,lfw_089,Uneven,0,whole crop,Face-aware CLAHE,31.155533333333334,59.41116666666667
+LFW,lfw_090,Dark,1,whole crop,Input,0.0,62.9024
+LFW,lfw_090,Dark,1,whole crop,CLAHE,48.25683333333333,15.537233333333333
+LFW,lfw_090,Dark,1,whole crop,Face-aware CLAHE,15.866733333333332,47.1786
+LFW,lfw_090,Bright,1,whole crop,Input,0.0,96.1635
+LFW,lfw_090,Bright,1,whole crop,CLAHE,8.579433333333334,96.683
+LFW,lfw_090,Bright,1,whole crop,Face-aware CLAHE,4.312266666666667,96.8091
+LFW,lfw_090,Low contrast,1,whole crop,Input,0.0,17.4052
+LFW,lfw_090,Low contrast,1,whole crop,CLAHE,70.71486666666667,71.30186666666667
+LFW,lfw_090,Low contrast,1,whole crop,Face-aware CLAHE,23.848766666666666,27.445566666666668
+LFW,lfw_090,Uneven,1,whole crop,Input,0.0,66.2147
+LFW,lfw_090,Uneven,1,whole crop,CLAHE,30.141166666666667,50.1528
+LFW,lfw_090,Uneven,1,whole crop,Face-aware CLAHE,8.583633333333333,58.935066666666664
+LFW,lfw_091,Dark,1,whole crop,Input,0.0,56.7732
+LFW,lfw_091,Dark,1,whole crop,CLAHE,40.06786666666667,17.6506
+LFW,lfw_091,Dark,1,whole crop,Face-aware CLAHE,9.7711,47.024033333333335
+LFW,lfw_091,Bright,1,whole crop,Input,0.0,90.5436
+LFW,lfw_091,Bright,1,whole crop,CLAHE,17.846566666666668,104.6859
+LFW,lfw_091,Bright,1,whole crop,Face-aware CLAHE,6.416566666666666,95.95383333333334
+LFW,lfw_091,Low contrast,1,whole crop,Input,0.0,29.853
+LFW,lfw_091,Low contrast,1,whole crop,CLAHE,51.384766666666664,58.2261
+LFW,lfw_091,Low contrast,1,whole crop,Face-aware CLAHE,15.149733333333334,33.0134
+LFW,lfw_091,Uneven,1,whole crop,Input,0.0,56.5195
+LFW,lfw_091,Uneven,1,whole crop,CLAHE,22.985966666666666,43.93366666666667
+LFW,lfw_091,Uneven,1,whole crop,Face-aware CLAHE,4.756466666666666,52.2961
+LFW,lfw_092,Dark,1,whole crop,Input,0.0,49.921
+LFW,lfw_092,Dark,1,whole crop,CLAHE,36.663133333333334,14.6324
+LFW,lfw_092,Dark,1,whole crop,Face-aware CLAHE,9.041133333333333,41.00366666666667
+LFW,lfw_092,Bright,1,whole crop,Input,0.0,96.7717
+LFW,lfw_092,Bright,1,whole crop,CLAHE,15.937566666666667,103.34806666666667
+LFW,lfw_092,Bright,1,whole crop,Face-aware CLAHE,7.0056666666666665,101.06183333333334
+LFW,lfw_092,Low contrast,1,whole crop,Input,0.0,23.1012
+LFW,lfw_092,Low contrast,1,whole crop,CLAHE,59.12526666666667,72.9388
+LFW,lfw_092,Low contrast,1,whole crop,Face-aware CLAHE,16.6999,34.7587
+LFW,lfw_092,Uneven,1,whole crop,Input,0.0,56.0858
+LFW,lfw_092,Uneven,1,whole crop,CLAHE,19.531966666666666,42.38843333333333
+LFW,lfw_092,Uneven,1,whole crop,Face-aware CLAHE,4.970833333333333,52.198366666666665
+LFW,lfw_093,Dark,1,whole crop,Input,0.0,54.7277
+LFW,lfw_093,Dark,1,whole crop,CLAHE,41.55513333333333,14.5037
+LFW,lfw_093,Dark,1,whole crop,Face-aware CLAHE,10.357533333333333,44.389833333333335
+LFW,lfw_093,Bright,1,whole crop,Input,0.0,95.872
+LFW,lfw_093,Bright,1,whole crop,CLAHE,10.0899,95.7505
+LFW,lfw_093,Bright,1,whole crop,Face-aware CLAHE,3.7180333333333335,96.4695
+LFW,lfw_093,Low contrast,1,whole crop,Input,0.0,22.5603
+LFW,lfw_093,Low contrast,1,whole crop,CLAHE,54.6376,63.39496666666667
+LFW,lfw_093,Low contrast,1,whole crop,Face-aware CLAHE,15.235233333333333,29.914933333333334
+LFW,lfw_093,Uneven,1,whole crop,Input,0.0,58.9286
+LFW,lfw_093,Uneven,1,whole crop,CLAHE,20.8547,44.52223333333333
+LFW,lfw_093,Uneven,1,whole crop,Face-aware CLAHE,3.4052,55.988533333333336
+LFW,lfw_094,Dark,1,whole crop,Input,0.0,50.7815
+LFW,lfw_094,Dark,1,whole crop,CLAHE,34.410466666666665,17.3875
+LFW,lfw_094,Dark,1,whole crop,Face-aware CLAHE,7.2367333333333335,43.5501
+LFW,lfw_094,Bright,1,whole crop,Input,0.0,91.2329
+LFW,lfw_094,Bright,1,whole crop,CLAHE,19.326433333333334,106.51793333333333
+LFW,lfw_094,Bright,1,whole crop,Face-aware CLAHE,8.491,98.8603
+LFW,lfw_094,Low contrast,1,whole crop,Input,0.0,30.3653
+LFW,lfw_094,Low contrast,1,whole crop,CLAHE,47.1867,60.14053333333333
+LFW,lfw_094,Low contrast,1,whole crop,Face-aware CLAHE,12.4173,37.48886666666667
+LFW,lfw_094,Uneven,1,whole crop,Input,0.0,55.898
+LFW,lfw_094,Uneven,1,whole crop,CLAHE,20.617466666666665,40.0264
+LFW,lfw_094,Uneven,1,whole crop,Face-aware CLAHE,3.8411666666666666,52.255833333333335
+LFW,lfw_095,Dark,1,whole crop,Input,0.0,69.2026
+LFW,lfw_095,Dark,1,whole crop,CLAHE,43.0525,26.536766666666665
+LFW,lfw_095,Dark,1,whole crop,Face-aware CLAHE,9.5535,59.6723
+LFW,lfw_095,Bright,1,whole crop,Input,0.0,90.3258
+LFW,lfw_095,Bright,1,whole crop,CLAHE,6.803333333333334,86.82853333333334
+LFW,lfw_095,Bright,1,whole crop,Face-aware CLAHE,2.7011333333333334,89.32993333333333
+LFW,lfw_095,Low contrast,1,whole crop,Input,0.0,18.553
+LFW,lfw_095,Low contrast,1,whole crop,CLAHE,47.24333333333333,41.31506666666667
+LFW,lfw_095,Low contrast,1,whole crop,Face-aware CLAHE,11.740966666666667,21.009433333333334
+LFW,lfw_095,Uneven,1,whole crop,Input,0.0,67.042
+LFW,lfw_095,Uneven,1,whole crop,CLAHE,26.220533333333332,52.3984
+LFW,lfw_095,Uneven,1,whole crop,Face-aware CLAHE,6.243666666666667,61.51273333333334
+LFW,lfw_096,Dark,0,whole crop,Input,0.0,58.0228
+LFW,lfw_096,Dark,0,whole crop,CLAHE,31.127,27.520266666666668
+LFW,lfw_096,Dark,0,whole crop,Face-aware CLAHE,31.127,27.520266666666668
+LFW,lfw_096,Bright,0,whole crop,Input,0.0,92.5177
+LFW,lfw_096,Bright,0,whole crop,CLAHE,10.8193,88.945
+LFW,lfw_096,Bright,0,whole crop,Face-aware CLAHE,10.8193,88.945
+LFW,lfw_096,Low contrast,0,whole crop,Input,0.0,22.2452
+LFW,lfw_096,Low contrast,0,whole crop,CLAHE,30.329866666666668,34.7402
+LFW,lfw_096,Low contrast,0,whole crop,Face-aware CLAHE,30.329866666666668,34.7402
+LFW,lfw_096,Uneven,0,whole crop,Input,0.0,59.3844
+LFW,lfw_096,Uneven,0,whole crop,CLAHE,19.028066666666668,44.89673333333333
+LFW,lfw_096,Uneven,0,whole crop,Face-aware CLAHE,19.028066666666668,44.89673333333333
+LFW,lfw_097,Dark,1,whole crop,Input,0.0,55.0706
+LFW,lfw_097,Dark,1,whole crop,CLAHE,38.707233333333335,16.767966666666666
+LFW,lfw_097,Dark,1,whole crop,Face-aware CLAHE,10.661633333333333,44.420566666666666
+LFW,lfw_097,Bright,1,whole crop,Input,0.0,96.7459
+LFW,lfw_097,Bright,1,whole crop,CLAHE,17.2701,100.64746666666667
+LFW,lfw_097,Bright,1,whole crop,Face-aware CLAHE,7.850666666666666,100.90356666666666
+LFW,lfw_097,Low contrast,1,whole crop,Input,0.0,19.3708
+LFW,lfw_097,Low contrast,1,whole crop,CLAHE,55.2183,64.42863333333334
+LFW,lfw_097,Low contrast,1,whole crop,Face-aware CLAHE,16.279566666666668,29.317566666666668
+LFW,lfw_097,Uneven,0,whole crop,Input,0.0,58.8539
+LFW,lfw_097,Uneven,0,whole crop,CLAHE,22.1656,43.5115
+LFW,lfw_097,Uneven,0,whole crop,Face-aware CLAHE,22.1656,43.5115
+LFW,lfw_098,Dark,1,whole crop,Input,0.0,68.0584
+LFW,lfw_098,Dark,1,whole crop,CLAHE,48.3631,20.2057
+LFW,lfw_098,Dark,1,whole crop,Face-aware CLAHE,11.5227,56.5401
+LFW,lfw_098,Bright,0,whole crop,Input,0.0,90.5076
+LFW,lfw_098,Bright,0,whole crop,CLAHE,7.193133333333333,88.09926666666667
+LFW,lfw_098,Bright,0,whole crop,Face-aware CLAHE,7.193133333333333,88.09926666666667
+LFW,lfw_098,Low contrast,1,whole crop,Input,0.0,20.514
+LFW,lfw_098,Low contrast,1,whole crop,CLAHE,60.765366666666665,55.58956666666667
+LFW,lfw_098,Low contrast,1,whole crop,Face-aware CLAHE,15.2623,21.440566666666665
+LFW,lfw_098,Uneven,0,whole crop,Input,0.0,67.1081
+LFW,lfw_098,Uneven,0,whole crop,CLAHE,25.932333333333332,51.25796666666667
+LFW,lfw_098,Uneven,0,whole crop,Face-aware CLAHE,25.932333333333332,51.25796666666667
+LFW,lfw_099,Dark,1,whole crop,Input,0.0,47.2631
+LFW,lfw_099,Dark,1,whole crop,CLAHE,35.7134,12.8385
+LFW,lfw_099,Dark,1,whole crop,Face-aware CLAHE,12.367433333333333,34.9342
+LFW,lfw_099,Bright,1,whole crop,Input,0.0,98.9734
+LFW,lfw_099,Bright,1,whole crop,CLAHE,19.530266666666666,109.46073333333334
+LFW,lfw_099,Bright,1,whole crop,Face-aware CLAHE,9.0035,105.38643333333333
+LFW,lfw_099,Low contrast,1,whole crop,Input,0.0,23.1471
+LFW,lfw_099,Low contrast,1,whole crop,CLAHE,59.7161,75.93233333333333
+LFW,lfw_099,Low contrast,1,whole crop,Face-aware CLAHE,24.770866666666667,43.5605
+LFW,lfw_099,Uneven,1,whole crop,Input,0.0,57.7759
+LFW,lfw_099,Uneven,1,whole crop,CLAHE,21.33203333333333,47.18793333333333
+LFW,lfw_099,Uneven,1,whole crop,Face-aware CLAHE,6.208666666666667,53.231233333333336

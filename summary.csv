@@ -1,0 +1,10 @@
+group,region,method,change_from_input_MAE,error_to_clean_MAE
+LFW,whole crop,CLAHE,32.699203250000004,55.945142583333336
+LFW,whole crop,Face-aware CLAHE,16.013819583333333,56.475493916666665
+LFW,whole crop,Input,0.0,58.7455225
+portrait,face box,CLAHE,25.17676233694202,33.927479202081464
+portrait,face box,Face-aware CLAHE,7.738499563237715,47.91742879043601
+portrait,face box,Input,0.0,54.64872011582594
+portrait,outside box,CLAHE,16.310184779174232,40.68144350198954
+portrait,outside box,Face-aware CLAHE,15.256564447038157,41.40030488201754
+portrait,outside box,Input,0.0,53.279444105174406
