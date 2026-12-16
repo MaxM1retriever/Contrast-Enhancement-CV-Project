@@ -22,7 +22,7 @@ from skimage import data
 
 out = Path(__file__).resolve().parent
 detector = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
-clahe = cv2.createCLAHE(40.0, (8, 8))
+clahe = cv2.createCLAHE(2.0, (8, 8))
 cv2.setNumThreads(1)
 
 def detect(image):
