@@ -3,8 +3,8 @@ import numpy as np
 
 
 ################ ENHANCE ##################
-#contrast limit default=40, default size=8x8
-def clahe_enhance(image, clip_limit=40.0, tile_grid_size=(8, 8)):
+#contrast limit=2.0, default size=8x8
+def clahe_enhance(image, clip_limit=2.0, tile_grid_size=(8, 8)):
 
     lab = cv2.cvtColor(image, cv2.COLOR_BGR2LAB) #convert BGR to LAB
     #grab the light channel separately from the other channels
